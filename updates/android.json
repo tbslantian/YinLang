@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "0.8.9",
-  "notes": "重做音频链路中的输出驱动切换页，驱动选项采用两列布局。\n显示当前输出设备的类型和名称，以及所选驱动使用的底层音频接口。\n区分已选驱动与实际激活状态，并显示当前驱动、采样率和位深。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.9/YinLang-0.8.9-release.apk",
-  "sha256": "9e95d2ddc57efc81d8d9e533a41f60bedeac5028f711c6629b6ed258f8e372e7",
-  "sizeBytes": 33623703
+  "versionCode": 57,
+  "versionName": "0.8.10",
+  "notes": "- 修复三星手机切回桌面后 USB 独占播放断声的问题，系统媒体卡片与实际播放进度同步。\n- DSD 无法直通时可转为 PCM 并继续使用 USB 独占，音频链路显示 DAC 实际协商的采样率和位深。\n- 修复部分本地 DSD 曲目卡在缓冲及转换后出现持续杂音的问题。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.10/YinLang-0.8.10-release.apk",
+  "sha256": "df43157d9162a488688aefd2dd6371abbcacdd5db1c18ad146885847ccb3b819",
+  "sizeBytes": 39133860
 }
