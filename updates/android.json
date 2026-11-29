@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "0.8.8",
-  "notes": "重新设计音频链路，按音轨、解码、重采样、信号处理、音量和输出分段展示。保真度与信号处理评分可点击查看依据。\n输出设置首屏显示当前驱动、采样率和位深。重采样与缓冲入口直接定位到对应设置，返回链路后保留滚动位置。\n统一浅色和深色主题下的音轨分析、音量旋钮、播放设置、重采样与 USB DSD 弹窗样式。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.8/YinLang-0.8.8-release.apk",
-  "sha256": "b7cd1b194923730357b37fe23786b765e41c9b924ca6037689a8904d1a5e94c0",
+  "versionCode": 56,
+  "versionName": "0.8.9",
+  "notes": "重做音频链路中的输出驱动切换页，驱动选项采用两列布局。\n显示当前输出设备的类型和名称，以及所选驱动使用的底层音频接口。\n区分已选驱动与实际激活状态，并显示当前驱动、采样率和位深。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.9/YinLang-0.8.9-release.apk",
+  "sha256": "9e95d2ddc57efc81d8d9e533a41f60bedeac5028f711c6629b6ed258f8e372e7",
   "sizeBytes": 33623703
 }
