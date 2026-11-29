@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "0.8.12",
-  "notes": "修正三星手机切到桌面或微信浏览文字时，PCM 音乐经 USB 独占输出仍可能断续的问题。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.12/YinLang-0.8.12-release.apk",
-  "sha256": "578646f4f4e4b77c23445562c8fc5f251ac8142205256d1b9b2b86f5d005f077",
+  "versionCode": 60,
+  "versionName": "0.8.13",
+  "notes": "- DSD 转 PCM 的 USB 独占链路采用 Float64 双精度软件重采样，SwR 截止频率比例为 97%。音频链路分别显示解码格式、重采样精度和 DAC 实际输出格式。\n- 支持硬件音量控制的 DAC 默认从 30% 开始，并记住按 DAC 型号调节的音量。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.13/YinLang-0.8.13-release.apk",
+  "sha256": "9eafd7309a83c2a696fc0c23a2d54268721b9857985291ce86ae7625504293e0",
   "sizeBytes": 39133860
 }
