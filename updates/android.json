@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "0.8.6",
-  "notes": "修复 Navidrome 等来源的较长 FLAC 在整轨分析过程中停住的问题。分析按照解码器时间戳反馈进度，让后续缓冲持续加载。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.6/YinLang-0.8.6-release.apk",
-  "sha256": "b3340b673a417eaffb9b7873c2bd3fed04976513a3e86b6d3b0e5150ba2168c1",
-  "sizeBytes": 32786969
+  "versionCode": 54,
+  "versionName": "0.8.7",
+  "notes": "Hi‑Res PCM 在跟随音轨时参考有线耳机和 USB DAC 公布的采样率、样本格式及声道规格。优先匹配原采样率，并尊重设备档案中允许的采样率。\n兼容的 Android 14+ USB 设备可通过 AudioTrack 使用 Android 首选混音格式。音频链路显示当前输出及回退状态。\n重采样新增 SWR 与 SoX，截止频率可按输出设备设置。应用内先转换采样率，再做音效和输出格式转换。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.7/YinLang-0.8.7-release.apk",
+  "sha256": "1dc78252c1971848270be6787dc933a925205ed8c359eac31bdeb58368c71e6b",
+  "sizeBytes": 33623703
 }
