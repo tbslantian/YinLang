@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "0.8.7",
-  "notes": "Hi‑Res PCM 在跟随音轨时参考有线耳机和 USB DAC 公布的采样率、样本格式及声道规格。优先匹配原采样率，并尊重设备档案中允许的采样率。\n兼容的 Android 14+ USB 设备可通过 AudioTrack 使用 Android 首选混音格式。音频链路显示当前输出及回退状态。\n重采样新增 SWR 与 SoX，截止频率可按输出设备设置。应用内先转换采样率，再做音效和输出格式转换。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.7/YinLang-0.8.7-release.apk",
-  "sha256": "1dc78252c1971848270be6787dc933a925205ed8c359eac31bdeb58368c71e6b",
+  "versionCode": 55,
+  "versionName": "0.8.8",
+  "notes": "重新设计音频链路，按音轨、解码、重采样、信号处理、音量和输出分段展示。保真度与信号处理评分可点击查看依据。\n输出设置首屏显示当前驱动、采样率和位深。重采样与缓冲入口直接定位到对应设置，返回链路后保留滚动位置。\n统一浅色和深色主题下的音轨分析、音量旋钮、播放设置、重采样与 USB DSD 弹窗样式。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.8/YinLang-0.8.8-release.apk",
+  "sha256": "b7cd1b194923730357b37fe23786b765e41c9b924ca6037689a8904d1a5e94c0",
   "sizeBytes": 33623703
 }
