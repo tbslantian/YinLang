@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "0.8.10",
-  "notes": "- 修复三星手机切回桌面后 USB 独占播放断声的问题，系统媒体卡片与实际播放进度同步。\n- DSD 无法直通时可转为 PCM 并继续使用 USB 独占，音频链路显示 DAC 实际协商的采样率和位深。\n- 修复部分本地 DSD 曲目卡在缓冲及转换后出现持续杂音的问题。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.10/YinLang-0.8.10-release.apk",
-  "sha256": "df43157d9162a488688aefd2dd6371abbcacdd5db1c18ad146885847ccb3b819",
+  "versionCode": 58,
+  "versionName": "0.8.11",
+  "notes": "- 修复 USB 独占播放时，切到哔哩哔哩等应用后两边都没声的问题。音浪暂停时会把 DAC 交还给系统。\n- 回到音浪点播放，可从暂停位置继续，并重新启用 USB 独占。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.11/YinLang-0.8.11-release.apk",
+  "sha256": "39eff8a53eb0745b582b6d73f49bb8c88f93bdfa452cac95c264257da18e12dd",
   "sizeBytes": 39133860
 }
