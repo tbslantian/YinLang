@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "0.8.11",
-  "notes": "- 修复 USB 独占播放时，切到哔哩哔哩等应用后两边都没声的问题。音浪暂停时会把 DAC 交还给系统。\n- 回到音浪点播放，可从暂停位置继续，并重新启用 USB 独占。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.11/YinLang-0.8.11-release.apk",
-  "sha256": "39eff8a53eb0745b582b6d73f49bb8c88f93bdfa452cac95c264257da18e12dd",
+  "versionCode": 59,
+  "versionName": "0.8.12",
+  "notes": "修正三星手机切到桌面或微信浏览文字时，PCM 音乐经 USB 独占输出仍可能断续的问题。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.12/YinLang-0.8.12-release.apk",
+  "sha256": "578646f4f4e4b77c23445562c8fc5f251ac8142205256d1b9b2b86f5d005f077",
   "sizeBytes": 39133860
 }
