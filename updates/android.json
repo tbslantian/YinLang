@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "0.8.14",
-  "notes": "- 普通 PCM 播放默认使用 AudioTrack。移除独立的 AAudio 独占驱动，原先使用该驱动的设备档案自动切换到 AudioTrack，并保留采样率、位深和缓冲设置。\n- 音频链路的「输出设备」显示采样率、采样格式和声道数。取得设备端协商格式时优先显示设备端规格，否则显示当前输出流格式。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.14/YinLang-0.8.14-release.apk",
-  "sha256": "7ef3d6d06fb6dffd69bc6d6d177b7d51924d4c187314a598215a3f72756030c8",
-  "sizeBytes": 39133860
+  "versionCode": 62,
+  "versionName": "0.8.15",
+  "notes": "- 新增「耳机音效」，包含 38 套耳机与通用均衡器预设。「音频链路 → 信号处理」显示当前应用的预设名称。\n- 常驻播放条支持上滑展开播放器，并提供续播入口。音乐页移除了「继续听歌」卡片。\n- 「媒体来源」支持添加并合并扫描多个自定义文件夹。\n- 「音频链路 → 输出设备」可选择本机扬声器、已连接的蓝牙耳机等设备，并保留曲目和播放位置。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.15/YinLang-0.8.15-release.apk",
+  "sha256": "6b02fa1140e63701c1edd5ae0749de3441b82093625755f5f239a16061db352d",
+  "sizeBytes": 39149496
 }
