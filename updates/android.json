@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "0.8.13",
-  "notes": "- DSD 转 PCM 的 USB 独占链路采用 Float64 双精度软件重采样，SwR 截止频率比例为 97%。音频链路分别显示解码格式、重采样精度和 DAC 实际输出格式。\n- 支持硬件音量控制的 DAC 默认从 30% 开始，并记住按 DAC 型号调节的音量。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.13/YinLang-0.8.13-release.apk",
-  "sha256": "9eafd7309a83c2a696fc0c23a2d54268721b9857985291ce86ae7625504293e0",
+  "versionCode": 61,
+  "versionName": "0.8.14",
+  "notes": "- 普通 PCM 播放默认使用 AudioTrack。移除独立的 AAudio 独占驱动，原先使用该驱动的设备档案自动切换到 AudioTrack，并保留采样率、位深和缓冲设置。\n- 音频链路的「输出设备」显示采样率、采样格式和声道数。取得设备端协商格式时优先显示设备端规格，否则显示当前输出流格式。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.14/YinLang-0.8.14-release.apk",
+  "sha256": "7ef3d6d06fb6dffd69bc6d6d177b7d51924d4c187314a598215a3f72756030c8",
   "sizeBytes": 39133860
 }
