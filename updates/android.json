@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "0.8.15",
-  "notes": "- 新增「耳机音效」，包含 38 套耳机与通用均衡器预设。「音频链路 → 信号处理」显示当前应用的预设名称。\n- 常驻播放条支持上滑展开播放器，并提供续播入口。音乐页移除了「继续听歌」卡片。\n- 「媒体来源」支持添加并合并扫描多个自定义文件夹。\n- 「音频链路 → 输出设备」可选择本机扬声器、已连接的蓝牙耳机等设备，并保留曲目和播放位置。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.15/YinLang-0.8.15-release.apk",
-  "sha256": "6b02fa1140e63701c1edd5ae0749de3441b82093625755f5f239a16061db352d",
-  "sizeBytes": 39149496
+  "versionCode": 63,
+  "versionName": "0.8.16",
+  "notes": "- 常驻播放条随手指向上展开，封面逐渐放大，曲目信息与播放控制随之显现。短拖松手会回弹。\n- 「夜幕」提升声波亮度，加入贴合波形的冷色光晕。\n- 「浮光」为响段保留更多波形起伏，减轻柱形长期顶满的问题。\n- Hi-Res PCM 按设备协商输出格式，音频链路显示实际驱动及协商状态。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.16/YinLang-0.8.16-release.apk",
+  "sha256": "39f7f11bf242f508455a8a0a715283a648205e88d671347bafc9141980d53af8",
+  "sizeBytes": 39165880
 }
