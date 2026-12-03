@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.8.16",
-  "notes": "- 常驻播放条随手指向上展开，封面逐渐放大，曲目信息与播放控制随之显现。短拖松手会回弹。\n- 「夜幕」提升声波亮度，加入贴合波形的冷色光晕。\n- 「浮光」为响段保留更多波形起伏，减轻柱形长期顶满的问题。\n- Hi-Res PCM 按设备协商输出格式，音频链路显示实际驱动及协商状态。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.16/YinLang-0.8.16-release.apk",
-  "sha256": "39f7f11bf242f508455a8a0a715283a648205e88d671347bafc9141980d53af8",
-  "sizeBytes": 39165880
+  "versionCode": 64,
+  "versionName": "0.8.17",
+  "notes": "- 新增「在线发现」，接入 LXServer 的精选、新歌、歌单、场景电台、歌手、榜单、汽水专栏和 MV 等栏目。可按栏目多选来源。\n- 在线发现入口采用双列宽封面，长按可从本机更换或恢复默认封面。页内采用可横滑的文字导航。\n- MV 支持横屏全屏。画面内可播放、暂停、拖动进度、切换画质和倍速。\n- 在线歌单、排行榜和搜索结果中，匹配到 MV 的歌曲会显示可直接点播的 MV 标识。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.17/YinLang-0.8.17-release.apk",
+  "sha256": "62cb8e9146aeed7df98d7a27b862b4124a6468977b11e32fb3f70788d4346751",
+  "sizeBytes": 39215032
 }
