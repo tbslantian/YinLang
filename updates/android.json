@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "0.8.19",
-  "notes": "- 新歌速递可切换网易云、QQ 音乐、酷狗、酷我和咪咕。未配置 LXServer 时从各平台的新歌榜读取。\n- 在线搜索、排行榜和歌单广场的歌曲会显示已匹配的 MV，点击直接观看。支持 LXServer 匹配，也支持通过网易云按歌名及歌手匹配。\n- 首页将新碟播客放在场景电台之后，将歌手广场放在下方一行的歌单广场之后。\n- 修复衍生雷达横滑后其余推荐卡片封面不加载的问题。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.19/YinLang-0.8.19-release.apk",
-  "sha256": "5e5c367e6d867261936ebe62dfee7f832e1d41cac6cde87269c10cd4d55c8b5d",
+  "versionCode": 67,
+  "versionName": "0.8.20",
+  "notes": "- 在线歌曲优先保留所选音质。先查缓存，再逐个尝试原平台已启用的音源，再跨平台寻找同一首歌并尝试同音质。所有同音质候选都失败后才切换音质。\n- 包含新歌速递的多平台来源、歌曲列表 MV 匹配、首页新碟播客及歌手广场导航，以及衍生雷达封面修复。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.20/YinLang-0.8.20-release.apk",
+  "sha256": "0d8c5857d72ce8bf3a0da9e84336e7a3739f2d74e7b887c5a35ba9af5b6ac046",
   "sizeBytes": 39107588
 }
