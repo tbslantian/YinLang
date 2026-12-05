@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "0.8.22",
-  "notes": "衍生雷达自动使用当前播放和收藏歌曲作为种子，最多 5 首。新版发现页缓存覆盖新歌速递、精品歌单、榜单等栏目，刷新失败时保留已有内容。总设置的歌单更新同时控制发现页刷新。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.22/YinLang-0.8.22-release.apk",
-  "sha256": "e6ccc2b666ae0b836c711d572fc6c33fb5ffe8703b97ea5d613e441e64d5b856",
+  "versionCode": 70,
+  "versionName": "0.8.23",
+  "notes": "修复安卓发现页配置 LXServer 后刷新失败的问题。服务器不可用时，精品歌单、榜单速览、新歌速递、衍生雷达等公共栏目自动切回可用的内置来源，并复用对应缓存。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.23/YinLang-0.8.23-release.apk",
+  "sha256": "226c9449edcfb1d1d52b1529bef8e4482e60c90ad6a2fda37bbe2d084e7549ae",
   "sizeBytes": 39107588
 }
