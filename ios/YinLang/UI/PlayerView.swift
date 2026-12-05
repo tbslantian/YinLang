@@ -938,8 +938,8 @@ private struct PlayerStage: View {
                 landscape: wide, emptyText: current?.kind == "episode" ? "有声书暂无歌词" : "暂无歌词") {
                     toggleControls()
                 }
-                .frame(width: lyricFrame.width, height: lyricFrame.height)
-                .position(x: lyricFrame.midX, y: lyricFrame.midY)
+                .frame(width: lyricFrame.width, height: wide ? lyricHeight : lyricFrame.height)
+                .position(x: lyricFrame.midX, y: wide ? lyricFrame.minY + lyricHeight / 2 : lyricFrame.midY)
                 .offset(x: wide || reduceMotion ? 0 : drag + (lyricVisible ? 0 : lyricWidth))
                 .opacity(ready ? (lyricVisible ? 1 - blend * 0.38 : blend) : 0)
                 .animation(drag == 0 ? controlsAnimation : nil, value: drag == 0)

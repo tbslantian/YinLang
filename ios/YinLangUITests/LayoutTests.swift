@@ -123,7 +123,8 @@ final class LayoutTests: XCTestCase {
         let controls = app.descendants(matching: .any).matching(identifier: "player-landscape-controls").firstMatch
         XCTAssertTrue(artwork.waitForExistence(timeout: 8)); XCTAssertTrue(lyrics.exists); XCTAssertTrue(controls.exists)
         let positioned = XCTNSPredicateExpectation(predicate: NSPredicate { _, _ in
-            artwork.frame.maxX <= lyrics.frame.minX && lyrics.frame.maxY <= controls.frame.minY + 1 && lyrics.frame.height > 32
+            guard artwork.exists, lyrics.exists, controls.exists else { return false }
+            return artwork.frame.maxX <= lyrics.frame.minX && lyrics.frame.maxY <= controls.frame.minY + 1 && lyrics.frame.height > 32
         }, object: app)
         XCTAssertEqual(XCTWaiter.wait(for: [positioned], timeout: 5), .completed, app.debugDescription)
         XCTAssertTrue(app.buttons["player-next"].firstMatch.isHittable, app.debugDescription)
@@ -285,8 +286,19 @@ final class LayoutTests: XCTestCase {
         XCTAssertTrue(second.waitForExistence(timeout: 8))
         let restored = app.buttons["library-playlist-open-playlist-1"].firstMatch
         XCTAssertGreaterThan(restored.frame.minY, second.frame.minY, "重启后必须保留排序")
-        second.coordinate(withNormalizedOffset: CGVector(dx: 0.8, dy: 0.5)).tap()
-        XCTAssertTrue(app.staticTexts["page-title-随心听"].waitForExistence(timeout: 5))
+        let scroll = app.scrollViews.firstMatch
+        let window = app.windows.firstMatch
+        for _ in 0..<4 {
+            let row = second.frame
+            let viewport = scroll.frame.intersection(window.frame)
+            let visibleTop = max(viewport.minY, app.staticTexts["page-title-音乐库"].frame.maxY + 14)
+            if row.midY > visibleTop && row.midY < viewport.maxY - 12 && second.isHittable { break }
+            if row.midY <= visibleTop { scroll.swipeDown() }
+            else { scroll.swipeUp() }
+        }
+        XCTAssertTrue(second.isHittable)
+        second.tap()
+        XCTAssertTrue(app.staticTexts["page-title-随心听"].waitForExistence(timeout: 8), app.debugDescription)
     }
     @MainActor func testLibraryPlaylistTabsAndCreationMatchAndroid() throws {
         let app = launch("library", extraArguments: ["-ui-shared-playlists", "-ui-reset-library-order"])
