@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "android-icon-sun.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
