@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "0.8.21",
-  "notes": "- 首页搜索、音乐库、有声书和设置入口字号加大，两排导航统一字号。\n- 精选推荐、排行榜等快捷入口采用与常驻播放条同色的半透明玻璃底。\n- 全屏播放 MV 时保持屏幕亮起，退出全屏或停止播放后恢复系统息屏计时。\n- 歌单、排行榜和搜索等歌曲列表的 MV 标签与音质标签并排。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.21/YinLang-0.8.21-release.apk",
-  "sha256": "78c5af4a1fbbd9b4c0dca7afdce1755ee7ece713d933b3e1b212f2de7ce720e6",
+  "versionCode": 69,
+  "versionName": "0.8.22",
+  "notes": "衍生雷达自动使用当前播放和收藏歌曲作为种子，最多 5 首。新版发现页缓存覆盖新歌速递、精品歌单、榜单等栏目，刷新失败时保留已有内容。总设置的歌单更新同时控制发现页刷新。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.22/YinLang-0.8.22-release.apk",
+  "sha256": "e6ccc2b666ae0b836c711d572fc6c33fb5ffe8703b97ea5d613e441e64d5b856",
   "sizeBytes": 39107588
 }
