@@ -22,13 +22,15 @@ enum UITestFixtures {
         if ProcessInfo.processInfo.arguments.contains("-ui-reset-next-settings") {
             UserDefaults.standard.removeObject(forKey: NextTrackSettings.parseKey); UserDefaults.standard.removeObject(forKey: NextTrackSettings.cacheKey)
         }
+        let fixtureAccount = Navidrome(base: "https://fixture.yinlang.invalid", user: "fixture", password: "").identity
         if ProcessInfo.processInfo.arguments.contains("-ui-reset-library-order") {
-            UserDefaults.standard.removeObject(forKey: "playlist-order:" + Navidrome(base: "https://fixture.yinlang.invalid", user: "fixture", password: "").identity)
+            UserDefaults.standard.removeObject(forKey: "playlist-order:" + fixtureAccount)
+        }
+        // Each launch can request a different library from the same fixture account.
+        for kind in ["count", "playlists"] {
+            try? FileManager.default.removeItem(at: Disk.support.appendingPathComponent(LibrarySnapshot.key(fixtureAccount, kind)))
         }
         UserDefaults.standard.set("https://fixture.yinlang.invalid", forKey:"nav-url"); UserDefaults.standard.set("fixture", forKey:"nav-user"); UserDefaults.standard.set("私人音乐库", forKey:"nav-alias")
-        // Root onAppear can run after a child .task. Notify account-bound
-        // pages after installing the fixture account so they reload it.
-        store.connectionRevision += 1
         store.plugins = [Plugin(id:"fixture-lx",name:"测试音源",version:"1.2.3",script:"/**\n * @name 测试音源\n */",address:"",books:false),Plugin(id:"fixture-book",name:"随身听书公开源合集",version:"5.7",script:"",address:"",books:true)]
         store.liked = songs.prefix(4).map { MediaItem($0, source:"wy") }; store.followed = playlists.map { MediaItem($0, kind:"playlist") }; store.bookshelf = books.prefix(4).map { MediaItem($0, source:"fixture-source", kind:"book") }; store.message = nil
         if ["player","lyrics","queue","song-menu","player-menu"].contains(screen) || ProcessInfo.processInfo.arguments.contains("-ui-mini-player") { player.queue = store.liked; player.duration = 245; player.elapsed = 62; player.buffered = 160; player.status = "FLAC · 24 bit · 96 kHz"; player.lyricText = songs[0].string("lrc"); player.lyrics = LyricLine.parse(player.lyricText) }
@@ -57,7 +59,7 @@ enum UITestFixtures {
         default: return ["list":songs,"more":false]
         }
     }
-    static func nav(_ command: String) -> JSONObject {
+    static func nav(_ command: String, parameters: [URLQueryItem]) -> JSONObject {
         switch command {
         case "getScanStatus": return ["scanStatus":["count":8,"scanning":false]]
         case "getPlaylists":
@@ -67,7 +69,11 @@ enum UITestFixtures {
                 return ["playlists":["playlist":rows + [other]]]
             }
             return ["playlists":["playlist":rows]]
-        case "getPlaylist": var row = playlists[0]; row["entry"] = songs; return ["playlist":row]
+        case "getPlaylist":
+            let id = parameters.first(where: { $0.name == "id" })?.value
+            var row = nav("getPlaylists", parameters: []).object("playlists").rows("playlist").first { $0.string("id") == id } ?? playlists[0]
+            row["entry"] = songs
+            return ["playlist": row]
         case "getRandomSongs": return ["randomSongs":["song":songs]]
         case "search3": return ["searchResult3":["song":songs]]
         case "getAlbumList2": return ["albumList2":["album":albums]]

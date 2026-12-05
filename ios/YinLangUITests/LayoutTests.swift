@@ -24,11 +24,17 @@ final class LayoutTests: XCTestCase {
         }
         let discovery = app.scrollViews["home-discovery-tabs"].firstMatch
         let soda = app.buttons["home-tab-soda"]
-        for _ in 0..<3 where !soda.isHittable { discovery.swipeLeft() }
+        for _ in 0..<3 {
+            if soda.exists && discovery.frame.contains(CGPoint(x: soda.frame.midX, y: soda.frame.midY)) { break }
+            discovery.swipeLeft()
+        }
         XCTAssertTrue(soda.isHittable)
         let shortcuts = app.scrollViews["home-shortcuts"].firstMatch
         let nas = app.buttons["home-shortcut-NAS 歌单"]
-        for _ in 0..<3 where !nas.isHittable { shortcuts.swipeLeft() }
+        for _ in 0..<3 {
+            if nas.exists && shortcuts.frame.contains(CGPoint(x: nas.frame.midX, y: nas.frame.midY)) { break }
+            shortcuts.swipeLeft()
+        }
         XCTAssertTrue(nas.isHittable)
         nas.tap()
         XCTAssertTrue(app.staticTexts["page-title-NAS 歌单"].waitForExistence(timeout: 5))
@@ -106,7 +112,9 @@ final class LayoutTests: XCTestCase {
         XCUIDevice.shared.orientation = .portrait
         defer { XCUIDevice.shared.orientation = .portrait }
         let app = launch("player")
-        XCTAssertEqual(app.staticTexts["player-audio-info"].firstMatch.label, "FLAC · 960 kbps · 96 kHz")
+        let audioInfo = app.buttons["player-audio-info"].firstMatch
+        XCTAssertTrue(audioInfo.waitForExistence(timeout: 8))
+        XCTAssertEqual(audioInfo.label, "FLAC · 960 kbps · 96 kHz")
         let portrait = app.descendants(matching: .any).matching(identifier: "player-artwork-stage").firstMatch
         XCTAssertTrue(portrait.waitForExistence(timeout: 8))
         XCUIDevice.shared.orientation = .landscapeLeft
@@ -288,15 +296,23 @@ final class LayoutTests: XCTestCase {
             app.scrollViews.firstMatch.swipeUp()
         }
         XCTAssertTrue(own.isSelected)
-        XCTAssertTrue(app.buttons["library-playlist-edit-playlist-1"].exists)
+        let ownPlaylist = app.buttons["library-playlist-open-playlist-1"].firstMatch
+        XCTAssertTrue(ownPlaylist.waitForExistence(timeout: 5))
         XCTAssertFalse(app.buttons["library-playlist-open-shared-1"].exists)
+        ownPlaylist.tap()
+        XCTAssertTrue(app.buttons["library-playlist-edit"].waitForExistence(timeout: 5))
+        app.buttons["返回"].firstMatch.tap()
         let shared = app.buttons["library-shared-tab"].firstMatch
         shared.tap()
         XCTAssertTrue(shared.isSelected)
-        XCTAssertTrue(app.buttons["library-playlist-open-shared-1"].firstMatch.waitForExistence(timeout: 5))
-        XCTAssertFalse(app.buttons["library-playlist-edit-shared-1"].exists)
+        let sharedPlaylist = app.buttons["library-playlist-open-shared-1"].firstMatch
+        XCTAssertTrue(sharedPlaylist.waitForExistence(timeout: 5))
         XCTAssertFalse(app.buttons["library-playlist-open-playlist-1"].exists)
         capture("library-android-shared-tab")
+        sharedPlaylist.tap()
+        XCTAssertTrue(app.staticTexts["page-title-其他用户的共享歌单"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["library-playlist-edit"].exists)
+        app.buttons["返回"].firstMatch.tap()
         app.buttons["library-create-playlist"].tap()
         XCTAssertTrue(app.alerts["创建歌单"].waitForExistence(timeout: 5))
         app.alerts["创建歌单"].buttons["取消"].tap()

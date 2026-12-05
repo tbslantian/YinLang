@@ -5,6 +5,12 @@ import Combine
 private final class AppServices: ObservableObject {
     let store = AppStore()
     let player = Player()
+
+    init() {
+#if DEBUG
+        UITestFixtures.prepare(store, player)
+#endif
+    }
 }
 
 @main
@@ -21,11 +27,7 @@ struct YinLangApp: App {
             RootView(store: store, player: player).environmentObject(store).environmentObject(player)
                 .tint(Palette.accent).environment(\.androidAppearanceRevision, accent + theme)
                 .modifier(ScheduledAppearance(mode: appearance))
-                .onAppear { player.attach(store)
-#if DEBUG
-                    UITestFixtures.prepare(store, player)
-#endif
-                }
+                .onAppear { player.attach(store) }
                 .task { await player.loadMusicResume() }
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .active { Task { await store.refreshIfDue() } }

@@ -237,29 +237,16 @@ final class CoreTests: XCTestCase {
         XCTAssertEqual(nested.rows("types").first?.string("type"), "flac")
     }
     @MainActor func testRedownloadReplacesOldSameFormatAndBypassesLocalFiles() async throws {
-        let fresh = Data("ID3new-selected-quality-audio".utf8)
-        let listener = try NWListener(using: .tcp, on: .any)
-        listener.newConnectionHandler = { connection in
-            connection.start(queue: .global())
-            connection.receive(minimumIncompleteLength: 1, maximumLength: 16384) { _, _, _, _ in
-                let header = "HTTP/1.1 200 OK\r\nContent-Type: audio/mpeg\r\nContent-Length: \(fresh.count)\r\nConnection: close\r\n\r\n"
-                connection.send(content: Data(header.utf8) + fresh, isComplete: true, completion: .contentProcessed { _ in connection.cancel() })
-            }
-        }
-        let port: UInt16 = try await withCheckedThrowingContinuation { continuation in
-            listener.stateUpdateHandler = { state in
-                if case .ready = state { listener.stateUpdateHandler = nil; continuation.resume(returning: listener.port!.rawValue) }
-                if case .failed(let error) = state { listener.stateUpdateHandler = nil; continuation.resume(throwing: error) }
-            }; listener.start(queue: .global())
-        }
-        defer { listener.cancel() }
+        let server = try PlaybackServer()
+        try await server.start()
+        defer { server.stop() }
         let store = AppStore(), defaults = UserDefaults.standard
         let oldPlugins = store.plugins, oldDownloads = store.downloads, oldQuality = defaults.object(forKey: "quality")
         let item = MediaItem(["id": UUID().uuidString, "name": "下载回归", "singer": "测试"], source: "wy")
-        let oldFile = UUID().uuidString + ".mp3", oldURL = Disk.documents.appendingPathComponent(oldFile)
-        let cache = Disk.directory(Disk.cache.appendingPathComponent("music")).appendingPathComponent(Disk.hash(store.cacheKey(item, quality: "320k")))
-        try Data("ID3old-low-quality".utf8).write(to: oldURL)
-        try Data("ID3old-cache".utf8).write(to: cache)
+        let oldFile = UUID().uuidString + ".wav", oldURL = Disk.documents.appendingPathComponent(oldFile)
+        let cache = Disk.directory(Disk.cache.appendingPathComponent("music")).appendingPathComponent(Disk.hash(store.cacheKey(item, quality: "flac")))
+        try Data("RIFFold-low-quality".utf8).write(to: oldURL)
+        try Data("RIFFold-cache".utf8).write(to: cache)
         defer {
             for download in store.downloads where download.item.id == item.id { try? FileManager.default.removeItem(at: Disk.documents.appendingPathComponent(download.filename)) }
             try? FileManager.default.removeItem(at: oldURL); try? FileManager.default.removeItem(at: cache)
@@ -267,14 +254,15 @@ final class CoreTests: XCTestCase {
             store.plugins = oldPlugins; store.downloads = oldDownloads
             if let oldQuality { defaults.set(oldQuality, forKey: "quality") } else { defaults.removeObject(forKey: "quality") }
         }
-        defaults.set("320k", forKey: "quality")
+        defaults.set("flac", forKey: "quality")
         store.plugins = []; store.downloads = [.init(item: item, filename: oldFile)]
-        let script = "lx.on('request', ({info}) => { if (!info.musicInfo.meta || info.type !== '320k') throw Error('missing compatibility fields'); return 'http://127.0.0.1:\(port)/audio'; }); lx.send('inited',{sources:{wy:{qualitys:['320k']}}});"
+        let script = "lx.on('request', ({info}) => { if (!info.musicInfo.meta || info.type !== 'flac') throw Error('missing compatibility fields'); return '\(server.base)/audio.wav'; }); lx.send('inited',{sources:{wy:{qualitys:['flac']}}});"
         try await store.install(Data(script.utf8), name: "fixture", address: "", books: false)
         await store.download(item)
+        XCTAssertEqual(server.fullRequests(containing: "/audio.wav"), 1, store.message ?? "")
         let downloaded = try XCTUnwrap(store.downloads.first)
         XCTAssertNotEqual(downloaded.filename, oldFile)
-        XCTAssertEqual(try Data(contentsOf: Disk.documents.appendingPathComponent(downloaded.filename)), fresh)
+        XCTAssertEqual(try Data(contentsOf: Disk.documents.appendingPathComponent(downloaded.filename)), server.audioData)
         XCTAssertFalse(FileManager.default.fileExists(atPath: oldURL.path))
     }
     func testPlaybackBoundaries() {

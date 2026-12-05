@@ -19,7 +19,7 @@ struct Navidrome: Sendable {
     }
     func get(_ command: String, _ parameters: [URLQueryItem] = []) async throws -> JSONObject {
 #if DEBUG
-        if UITestFixtures.active { return UITestFixtures.nav(command) }
+        if UITestFixtures.active { return UITestFixtures.nav(command, parameters: parameters) }
 #endif
         let (data, response) = try await URLSession.shared.data(from: endpoint(command, parameters))
         guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw AppFailure.message("音乐库服务器请求失败") }

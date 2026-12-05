@@ -7,7 +7,7 @@ import UIKit
 
 // Serve real PCM audio through HTTP, including the Range requests AVPlayer uses.
 // No third-party accounts or external music URLs are required for this regression.
-private final class PlaybackServer: @unchecked Sendable {
+final class PlaybackServer: @unchecked Sendable {
     private let listener: NWListener
     private let queue = DispatchQueue(label: "YinLang.PlaybackFixture")
     private let wave: Data

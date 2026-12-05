@@ -1,6 +1,6 @@
 import SwiftUI
 
-private enum LibrarySnapshot {
+enum LibrarySnapshot {
     static func key(_ account: String, _ kind: String, _ id: String = "") -> String {
         "nav-snapshot-" + Disk.hash(jsonText([account, kind, id])) + ".json"
     }
@@ -116,7 +116,7 @@ struct LibraryView: View {
         if let cached, playlists.isEmpty { applyPlaylists(cached, nav: nav) }
         let countKey = LibrarySnapshot.key(nav.identity, "count")
         songCount = songCount ?? Disk.read(countKey, fallback: Optional<Int>.none)
-        if preferCache && cached != nil { return }
+        if preferCache && cached != nil && songCount != nil { return }
         async let total = try? nav.songCount()
         do {
             let result = try await nav.get("getPlaylists").object("playlists").rows("playlist")
