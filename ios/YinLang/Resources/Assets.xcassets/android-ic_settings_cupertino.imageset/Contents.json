@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "android-ic_settings_cupertino.svg",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

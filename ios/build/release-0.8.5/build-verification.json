@@ -1,0 +1,15 @@
+{
+  "commit": "476ad325de4ee1ce09df7c42a1fd39668c3a3b06",
+  "run": "44541842771",
+  "version": "0.8.5",
+  "build": "8",
+  "name": "YinLang",
+  "devices": [
+    1,
+    2
+  ],
+  "minimumOS": "17.0",
+  "unsigned": true,
+  "sha256": "de42a1c46794c9481d5db6b65bdeec42ac694fb395ce4d4e8d75edc3cd782462",
+  "bytes": 3840201
+}

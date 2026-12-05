@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "android-icon-shuffle.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}
