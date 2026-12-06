@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "0.8.25",
-  "notes": "首页「我的歌单」新增备份导出。关注的歌单和自定义在线歌单一起备份为 JSON，保留歌曲信息和排列顺序。可保存到手机，也可通过系统分享发送到微信、QQ 等应用。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.25/YinLang-0.8.25-release.apk",
-  "sha256": "e8dd452d14be14d3fa9c0cd6256700b8bd966fd3ffdce05098ea791156a14d9c",
+  "versionCode": 73,
+  "versionName": "0.8.26",
+  "notes": "播放器可点击歌名或歌手名直接搜索。Navidrome 歌曲在资料库搜索，其余音乐使用聚合在线搜索。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.26/YinLang-0.8.26-release.apk",
+  "sha256": "2cfa544f1e284ddeb2dd2c65301978ceb936026ebaecd16cf5858b48a53175ae",
   "sizeBytes": 39125048
 }
