@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "0.8.23",
-  "notes": "修复安卓发现页配置 LXServer 后刷新失败的问题。服务器不可用时，精品歌单、榜单速览、新歌速递、衍生雷达等公共栏目自动切回可用的内置来源，并复用对应缓存。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.23/YinLang-0.8.23-release.apk",
-  "sha256": "226c9449edcfb1d1d52b1529bef8e4482e60c90ad6a2fda37bbe2d084e7549ae",
-  "sizeBytes": 39107588
+  "versionCode": 71,
+  "versionName": "0.8.24",
+  "notes": "修复衍生雷达种子更新。新播放的歌曲排到首位，最近播放与收藏最多选出 5 首不同歌曲。本机歌曲缺少歌手信息时可用歌名作为种子。种子列表左滑可移除，也可从选种列表重新加入。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.24/YinLang-0.8.24-release.apk",
+  "sha256": "e976ff011c08536486e3e5fbd49abaf8d15030abacca817bb0b26f3cc661fce3",
+  "sizeBytes": 39107648
 }
