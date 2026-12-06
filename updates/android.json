@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "0.8.26",
-  "notes": "播放器可点击歌名或歌手名直接搜索。Navidrome 歌曲在资料库搜索，其余音乐使用聚合在线搜索。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.26/YinLang-0.8.26-release.apk",
-  "sha256": "2cfa544f1e284ddeb2dd2c65301978ceb936026ebaecd16cf5858b48a53175ae",
+  "versionCode": 74,
+  "versionName": "0.8.27",
+  "notes": "修复三星手机息屏自动切歌时，系统冻结播放进程导致下一首无声的问题。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.27/YinLang-0.8.27-release.apk",
+  "sha256": "16d8a16810b1ec70cead163ceed2629f41e993f0119d9c9f1e8c6109f1aeea28",
   "sizeBytes": 39125048
 }
