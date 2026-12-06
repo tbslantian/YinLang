@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "0.8.24",
-  "notes": "修复衍生雷达种子更新。新播放的歌曲排到首位，最近播放与收藏最多选出 5 首不同歌曲。本机歌曲缺少歌手信息时可用歌名作为种子。种子列表左滑可移除，也可从选种列表重新加入。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.24/YinLang-0.8.24-release.apk",
-  "sha256": "e976ff011c08536486e3e5fbd49abaf8d15030abacca817bb0b26f3cc661fce3",
-  "sizeBytes": 39107648
+  "versionCode": 72,
+  "versionName": "0.8.25",
+  "notes": "首页「我的歌单」新增备份导出。关注的歌单和自定义在线歌单一起备份为 JSON，保留歌曲信息和排列顺序。可保存到手机，也可通过系统分享发送到微信、QQ 等应用。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.25/YinLang-0.8.25-release.apk",
+  "sha256": "e8dd452d14be14d3fa9c0cd6256700b8bd966fd3ffdce05098ea791156a14d9c",
+  "sizeBytes": 39125048
 }
