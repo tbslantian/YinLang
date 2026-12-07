@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "0.8.27",
-  "notes": "修复三星手机息屏自动切歌时，系统冻结播放进程导致下一首无声的问题。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.27/YinLang-0.8.27-release.apk",
-  "sha256": "16d8a16810b1ec70cead163ceed2629f41e993f0119d9c9f1e8c6109f1aeea28",
-  "sizeBytes": 39125048
+  "versionCode": 75,
+  "versionName": "0.8.28",
+  "notes": "支持网易云、QQ、酷狗、汽水账号登录与个性化推荐，平台歌单归入我的歌单。修复汽水音乐登录后部分内容封面空白。桌面歌词开关和选项归入歌词设置，卡片齿轮可调透明度，长按可调整宽高。首页平台切换显示头像与平台名。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.28/YinLang-0.8.28-release.apk",
+  "sha256": "fae81c60031245fac138025c18a07176585a3d50ef78730d1ae47c8056772510",
+  "sizeBytes": 39575255
 }
