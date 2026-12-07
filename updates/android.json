@@ -1,8 +1,8 @@
 {
-  "versionCode": 79,
-  "versionName": "0.8.32",
-  "notes": "修复关闭桌面歌词时，常驻播放条漏读部分歌曲逐字歌词的问题。常驻播放条可复用完整播放器的歌词缓存，单行和双行显示按个性化设置生效。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.32/YinLang-0.8.32-release.apk",
-  "sha256": "f7510590587f5155a122c1ebd84ac75e9f221ec8b5c24fe5313cbe9e4dbc1919",
-  "sizeBytes": 39575255
+  "versionCode": 80,
+  "versionName": "0.8.33",
+  "notes": "QQ 音乐、网易云、酷狗和汽水的首页歌单、电台和歌手等歌曲详情统一使用带序号的榜单卡片。时长统一显示为分:秒，有数据时展示音质和 MV 标签。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.33/YinLang-0.8.33-release.apk",
+  "sha256": "2a0c76f2086ff7df1ec584aaa7d25d748b8ad552935fc63935ceb961c4e37eda",
+  "sizeBytes": 39511151
 }
