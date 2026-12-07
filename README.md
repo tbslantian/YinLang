@@ -1,6 +1,7 @@
 # 音浪 YinLang
 
 音浪是面向 Android、iPhone 和 iPad 的音乐与有声书播放器。一个应用里可以逛在线排行榜、播放自己在 Navidrome 上收藏的专辑，也可以在断网后继续听已缓存的歌曲和章节。
+本项目不提供任何音乐源与破解
 
 Android 版支持 Android 9 及以上。安装后可在「总设置 → 关于 → 检查更新」下载新版。 [APK 下载](https://github.com/tbslantian/YinLang/releases) · [Android 更新清单](https://github.com/tbslantian/YinLang/blob/main/updates/android.json)
 
@@ -38,15 +39,10 @@ Android 版支持 Android 9 及以上。安装后可在「总设置 → 关于 �
 </tbody>
 </table>
 
-### 在线排行榜
-
-<p align="center"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/online-charts-source-picker.jpg" alt="在线排行榜音乐平台选择" width="300"></p>
-
-在线排行榜可在网易云音乐、QQ 音乐、酷狗、酷我和咪咕音乐等平台间切换。
 
 ## 在线音乐
 
-- 在网易云音乐、QQ 音乐、酷狗音乐、酷我音乐和咪咕音乐间搜索歌曲，按平台浏览排行榜。在线歌单可按分类或关键词查找，也能通过分享链接打开。榜单和歌单支持列表、卡片布局，列数可按屏幕宽度调整。
+- 在线歌单可按分类或关键词查找，也能通过分享链接打开。榜单和歌单支持列表、卡片布局，列数可按屏幕宽度调整。
 - 导入兼容的 LX 音源后，可选音质、收藏、加入队列或下载到本机。播放时可提前解析下一首，也可开启预缓存。已完整缓存的歌曲可以离线重播。实际可播放的曲目、音质和歌词由音源及平台提供。
 - 连接兼容的下载服务后，可按可用音质把歌曲推送到服务器保存。搜索页提供本机搜索历史，便于重用常搜的歌名或艺人。
 - **Android** 支持搜索联想、关注在线歌单、按计划更新歌单，并可限制为仅在不计费网络下自动更新。可为已导入的音源设置更新地址。播放器可查看来源支持的歌曲热门评论和最新评论。
