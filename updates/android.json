@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "0.8.29",
-  "notes": "修复「我的歌单 → 网易云」同步后封面留空的问题。修复深色歌词设置中桌面歌词相关文字与透明度滑块的配色。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.29/YinLang-0.8.29-release.apk",
-  "sha256": "9226321b52149eab9596d30976b8ff6adf2dd1d01dd0823eecb28f611be32688",
+  "versionCode": 77,
+  "versionName": "0.8.30",
+  "notes": "缓存管理新增容量选项，音乐和有声书可分别选择预设容量、关闭缓存或自定义。包含网易云账号歌单封面和深色歌词设置的文字、透明度滑块配色修复。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.30/YinLang-0.8.30-release.apk",
+  "sha256": "bea99af959f3959503d8f81f6e8d654ea4cf2d3a99e547b4dcd650f55dd8f516",
   "sizeBytes": 39575255
 }
