@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "0.8.30",
-  "notes": "缓存管理新增容量选项，音乐和有声书可分别选择预设容量、关闭缓存或自定义。包含网易云账号歌单封面和深色歌词设置的文字、透明度滑块配色修复。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.30/YinLang-0.8.30-release.apk",
-  "sha256": "bea99af959f3959503d8f81f6e8d654ea4cf2d3a99e547b4dcd650f55dd8f516",
+  "versionCode": 78,
+  "versionName": "0.8.31",
+  "notes": "已导入音源支持长按拖动，按保存的顺序解析。音乐设置新增单音源解析超时和缓冲启动超时，默认各 5 秒，可分别设为 1–30 秒。超时后自动尝试下一个已启用的音源。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.31/YinLang-0.8.31-release.apk",
+  "sha256": "3142e9464f3782fdb1a582917273d53568600868d9b339448283731614a436b8",
   "sizeBytes": 39575255
 }
