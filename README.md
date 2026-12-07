@@ -1,8 +1,6 @@
 # 音浪 YinLang
-
+本项目不提供任何音乐源与破解！
 音浪是面向 Android、iPhone 和 iPad 的音乐与有声书播放器。一个应用里可以逛在线排行榜、播放自己在 Navidrome 上收藏的专辑，也可以在断网后继续听已缓存的歌曲和章节。
-本项目不提供任何音乐源与破解
-
 Android 版支持 Android 9 及以上。安装后可在「总设置 → 关于 → 检查更新」下载新版。 [APK 下载](https://github.com/tbslantian/YinLang/releases) · [Android 更新清单](https://github.com/tbslantian/YinLang/blob/main/updates/android.json)
 
 ## 应用截图
