@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "0.8.31",
-  "notes": "已导入音源支持长按拖动，按保存的顺序解析。音乐设置新增单音源解析超时和缓冲启动超时，默认各 5 秒，可分别设为 1–30 秒。超时后自动尝试下一个已启用的音源。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.31/YinLang-0.8.31-release.apk",
-  "sha256": "3142e9464f3782fdb1a582917273d53568600868d9b339448283731614a436b8",
+  "versionCode": 79,
+  "versionName": "0.8.32",
+  "notes": "修复关闭桌面歌词时，常驻播放条漏读部分歌曲逐字歌词的问题。常驻播放条可复用完整播放器的歌词缓存，单行和双行显示按个性化设置生效。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.32/YinLang-0.8.32-release.apk",
+  "sha256": "f7510590587f5155a122c1ebd84ac75e9f221ec8b5c24fe5313cbe9e4dbc1919",
   "sizeBytes": 39575255
 }
