@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "0.8.35",
-  "notes": "修复安卓版完整播放器偶尔不显示歌曲封面的问题。网易云封面改为按显示需要请求清晰图，加载时优先显示已获取的封面。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.35/YinLang-0.8.35-release.apk",
-  "sha256": "3d107c2d4affd44654cd505873ec943c6db82c580e9d9f2f438b45be54641e45",
+  "versionCode": 83,
+  "versionName": "0.8.36",
+  "notes": "修复搜索、榜单和歌单的 Master、Atmos 等音质标签。下载到本机和推送到服务器时可检测母带音质，原平台解析失败后会查找其他平台上的同一首歌。修复夜间模式下两个下载弹窗的文字和单选标记对比度。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.36/YinLang-0.8.36-release.apk",
+  "sha256": "2024786946292b0795929354e91f32eedf7f8622a3e1e39c9d97bb60d1dd74fb",
   "sizeBytes": 39511151
 }
