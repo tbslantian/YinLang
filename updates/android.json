@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "0.8.36",
-  "notes": "修复搜索、榜单和歌单的 Master、Atmos 等音质标签。下载到本机和推送到服务器时可检测母带音质，原平台解析失败后会查找其他平台上的同一首歌。修复夜间模式下两个下载弹窗的文字和单选标记对比度。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.36/YinLang-0.8.36-release.apk",
-  "sha256": "2024786946292b0795929354e91f32eedf7f8622a3e1e39c9d97bb60d1dd74fb",
+  "versionCode": 84,
+  "versionName": "0.8.37",
+  "notes": "修复 Navidrome 歌单原顺序不能切换为降序的问题。长按拖动后的顺序会保存到服务器，刷新和重新打开歌单后仍然保留。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.37/YinLang-0.8.37-release.apk",
+  "sha256": "bf8b798e587e995640d82e4528cc2b161412e1286f29d20d2b1ae056c1d35855",
   "sizeBytes": 39511151
 }
