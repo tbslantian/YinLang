@@ -1,8 +1,8 @@
 {
-  "versionCode": 84,
-  "versionName": "0.8.37",
-  "notes": "修复 Navidrome 歌单原顺序不能切换为降序的问题。长按拖动后的顺序会保存到服务器，刷新和重新打开歌单后仍然保留。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.37/YinLang-0.8.37-release.apk",
-  "sha256": "bf8b798e587e995640d82e4528cc2b161412e1286f29d20d2b1ae056c1d35855",
+  "versionCode": 85,
+  "versionName": "0.8.38",
+  "notes": "修复 Navidrome 歌单包含缺失文件时长按拖动无法保存的问题。按服务端保留的实际条目编号排序，支持长歌单分页，并在保存失败时显示服务器返回的原因。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.38/YinLang-0.8.38-release.apk",
+  "sha256": "8c2337b91066b70ad127f6ce0806bd37c61f7ac8fc38f75c8d6b879dfd84ccbc",
   "sizeBytes": 39511151
 }
