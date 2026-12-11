@@ -1,8 +1,8 @@
 {
-  "versionCode": 85,
-  "versionName": "0.8.38",
-  "notes": "修复 Navidrome 歌单包含缺失文件时长按拖动无法保存的问题。按服务端保留的实际条目编号排序，支持长歌单分页，并在保存失败时显示服务器返回的原因。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.38/YinLang-0.8.38-release.apk",
-  "sha256": "8c2337b91066b70ad127f6ce0806bd37c61f7ac8fc38f75c8d6b879dfd84ccbc",
-  "sizeBytes": 39511151
+  "versionCode": 89,
+  "versionName": "0.8.42",
+  "notes": "修复登录后的每日推荐、热门歌曲、电台、最近播放和推荐歌单曲目缺少音质标签的问题。网易云和 QQ 音乐按歌曲标识补齐音质，酷狗保留各档音质数据，汽水显示平台回包中明确提供的音质。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.42/YinLang-0.8.42-release.apk",
+  "sha256": "b6a0efdaa62a701b0b0b97cff72691cb18ec42997e31115ee06221875ee2b807",
+  "sizeBytes": 39527535
 }
