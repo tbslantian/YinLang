@@ -1,8 +1,8 @@
 {
-  "versionCode": 89,
-  "versionName": "0.8.42",
-  "notes": "修复登录后的每日推荐、热门歌曲、电台、最近播放和推荐歌单曲目缺少音质标签的问题。网易云和 QQ 音乐按歌曲标识补齐音质，酷狗保留各档音质数据，汽水显示平台回包中明确提供的音质。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.42/YinLang-0.8.42-release.apk",
-  "sha256": "b6a0efdaa62a701b0b0b97cff72691cb18ec42997e31115ee06221875ee2b807",
+  "versionCode": 90,
+  "versionName": "0.8.43",
+  "notes": "音乐设置合并音源更新功能。已导入音源显示版本号和更新状态，点开可单独更新或修改更新地址。立即检查所有音源和自动更新开关移到已导入音源上方。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.43/YinLang-0.8.43-release.apk",
+  "sha256": "f8149995b8cdad06b84ab68eb104727d7c1fdb642a56ab0a1458bc486ba0e0bb",
   "sizeBytes": 39527535
 }
