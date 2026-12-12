@@ -1,8 +1,8 @@
 {
-  "versionCode": 94,
-  "versionName": "0.8.47",
-  "notes": "霓虹唱机换成透明彩虹玻璃唱片，可透过唱片看到固定的电路板。紫、粉、蓝折射光和歌曲封面随唱片旋转，保留完整唱机与唱臂动作。\n修复网易云歌曲搜索和翻页，恢复网易云在聚合搜索中的结果。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.47/YinLang-0.8.47-release.apk",
-  "sha256": "e6399de67dd5f54fbb7019ce41018f204df83a7b9103538d992d844bff137ed2",
-  "sizeBytes": 49775787
+  "versionCode": 95,
+  "versionName": "0.8.48",
+  "notes": "修复 QQ 音乐歌曲搜索失败。单平台和聚合搜索均支持加载下一页，避免重复显示首页结果。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.48/YinLang-0.8.48-release.apk",
+  "sha256": "eaaadbca8f9a5f56e25ae997406e99e0f8870da583ed9c675b398bc08dd12d5a",
+  "sizeBytes": 49776503
 }
