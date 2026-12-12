@@ -1,8 +1,8 @@
 {
-  "versionCode": 93,
-  "versionName": "0.8.46",
-  "notes": "霓虹唱机与音频链路共用实体风格音量旋钮。银色拉丝金属、滚花侧边和紫粉霓虹灯环，拖动时灯环、刻线和百分比随实际音量变化。\n霓虹唱机播放时放下唱头，切歌时抬起唱臂并重新落下，暂停时归位。黑胶唱片与中央封面一起旋转。\n播放器通过左右滑动切换封面与歌词，点击页面空白处不会切换。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.46/YinLang-0.8.46-release.apk",
-  "sha256": "dff074e4b7dc86b0b4bb21719c5f809ce8e8e2def80df6a075e388e8be4fe6a9",
-  "sizeBytes": 46050551
+  "versionCode": 94,
+  "versionName": "0.8.47",
+  "notes": "霓虹唱机换成透明彩虹玻璃唱片，可透过唱片看到固定的电路板。紫、粉、蓝折射光和歌曲封面随唱片旋转，保留完整唱机与唱臂动作。\n修复网易云歌曲搜索和翻页，恢复网易云在聚合搜索中的结果。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.47/YinLang-0.8.47-release.apk",
+  "sha256": "e6399de67dd5f54fbb7019ce41018f204df83a7b9103538d992d844bff137ed2",
+  "sizeBytes": 49775787
 }
