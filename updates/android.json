@@ -1,8 +1,8 @@
 {
-  "versionCode": 97,
-  "versionName": "0.8.50",
-  "notes": "新增幻彩唱机播放器样式。粉紫发光圆环与唱片同轴旋转，弧形电路板固定，唱臂随播放、暂停和切歌抬落。机身按键支持播放、暂停和切歌，点击金属旋钮可调节音量。播放器左下角改为歌曲评论，播放器样式可在播放器菜单选择。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.50/YinLang-0.8.50-release.apk",
-  "sha256": "4ebc27e67fb27be19109c873948954be5846991615e68e3e6e7e1a697f7781cd",
+  "versionCode": 98,
+  "versionName": "0.8.51",
+  "notes": "修复衍生雷达遗漏最近播放歌曲的问题。当前播放和本机已保存的播放记录可参与选种，有效种子最多 5 首，可选历史最多 100 首。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.51/YinLang-0.8.51-release.apk",
+  "sha256": "b97c18f9f35c1b743500dfd5724ac411ace087bd843763923f7c0544a5ca0742",
   "sizeBytes": 50629431
 }
