@@ -1,8 +1,8 @@
 {
-  "versionCode": 91,
-  "versionName": "0.8.44",
-  "notes": "新增「霓虹唱机」播放器样式，保留完整唱机机身与底部接口，歌曲封面显示在黑胶中央并随播放旋转，暂停时停止。唱机素材去除外部黑底，支持横竖屏和深浅色播放器。播放器左下角按钮可在方形封面、霓虹唱机、旋转黑胶三种样式间循环切换，长按可直接选择。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.44/YinLang-0.8.44-release.apk",
-  "sha256": "f71bbbc9ae28ee126ac5cd2c6b7cdad8b2987bd8670e7b6a16a9302f0321e388",
-  "sizeBytes": 41153951
+  "versionCode": 93,
+  "versionName": "0.8.46",
+  "notes": "霓虹唱机与音频链路共用实体风格音量旋钮。银色拉丝金属、滚花侧边和紫粉霓虹灯环，拖动时灯环、刻线和百分比随实际音量变化。\n霓虹唱机播放时放下唱头，切歌时抬起唱臂并重新落下，暂停时归位。黑胶唱片与中央封面一起旋转。\n播放器通过左右滑动切换封面与歌词，点击页面空白处不会切换。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.46/YinLang-0.8.46-release.apk",
+  "sha256": "dff074e4b7dc86b0b4bb21719c5f809ce8e8e2def80df6a075e388e8be4fe6a9",
+  "sizeBytes": 46050551
 }
