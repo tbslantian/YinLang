@@ -1,8 +1,8 @@
 {
-  "versionCode": 90,
-  "versionName": "0.8.43",
-  "notes": "音乐设置合并音源更新功能。已导入音源显示版本号和更新状态，点开可单独更新或修改更新地址。立即检查所有音源和自动更新开关移到已导入音源上方。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.43/YinLang-0.8.43-release.apk",
-  "sha256": "f8149995b8cdad06b84ab68eb104727d7c1fdb642a56ab0a1458bc486ba0e0bb",
-  "sizeBytes": 39527535
+  "versionCode": 91,
+  "versionName": "0.8.44",
+  "notes": "新增「霓虹唱机」播放器样式，保留完整唱机机身与底部接口，歌曲封面显示在黑胶中央并随播放旋转，暂停时停止。唱机素材去除外部黑底，支持横竖屏和深浅色播放器。播放器左下角按钮可在方形封面、霓虹唱机、旋转黑胶三种样式间循环切换，长按可直接选择。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.44/YinLang-0.8.44-release.apk",
+  "sha256": "f71bbbc9ae28ee126ac5cd2c6b7cdad8b2987bd8670e7b6a16a9302f0321e388",
+  "sizeBytes": 41153951
 }
