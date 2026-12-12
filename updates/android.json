@@ -1,8 +1,8 @@
 {
-  "versionCode": 95,
-  "versionName": "0.8.48",
-  "notes": "修复 QQ 音乐歌曲搜索失败。单平台和聚合搜索均支持加载下一页，避免重复显示首页结果。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.48/YinLang-0.8.48-release.apk",
-  "sha256": "eaaadbca8f9a5f56e25ae997406e99e0f8870da583ed9c675b398bc08dd12d5a",
+  "versionCode": 96,
+  "versionName": "0.8.49",
+  "notes": "恢复横屏歌词页的轻点操作。轻点歌词空白处可收起或展开播放控制，左侧唱片继续显示，右侧歌词随布局扩展。移除横屏右上角的全屏按钮。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.49/YinLang-0.8.49-release.apk",
+  "sha256": "315002ddc643c867f3474331422548004f826dec0ee68fabde7ddb29f4646b97",
   "sizeBytes": 49776503
 }
