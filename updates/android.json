@@ -1,8 +1,8 @@
 {
-  "versionCode": 98,
-  "versionName": "0.8.51",
-  "notes": "修复衍生雷达遗漏最近播放歌曲的问题。当前播放和本机已保存的播放记录可参与选种，有效种子最多 5 首，可选历史最多 100 首。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.51/YinLang-0.8.51-release.apk",
-  "sha256": "b97c18f9f35c1b743500dfd5724ac411ace087bd843763923f7c0544a5ca0742",
-  "sizeBytes": 50629431
+  "versionCode": 99,
+  "versionName": "0.8.52",
+  "notes": "发现页九个栏目及详情、刷新、跨平台匹配和 MV 均改为由内置来源直连。配置的服务端地址仅用于服务器下载和任务管理。衍生雷达只保留最近 5 首历史记录，新记录自动替换最旧的一首。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.52/YinLang-0.8.52-release.apk",
+  "sha256": "00b30fd71342c4b3df844405e28edcc5b3e5b1caf2e1337855c6c61f8a4b4499",
+  "sizeBytes": 50619811
 }
