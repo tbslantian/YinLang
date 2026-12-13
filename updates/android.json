@@ -1,8 +1,8 @@
 {
-  "versionCode": 101,
-  "versionName": "0.8.54",
-  "notes": "修复衍生雷达中被移除的歌曲重新播放后无法自动进入有效种子的问题。重播后该歌曲可重新参与自动选种，其他已移除歌曲保留原设置。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.54/YinLang-0.8.54-release.apk",
-  "sha256": "903ceeebc393f1d800dbc05ae3062c8a0b1f9d8c51cc7fcad2d7d08530eea02d",
-  "sizeBytes": 50636195
+  "versionCode": 102,
+  "versionName": "0.8.55",
+  "notes": "总设置的下载管理新增「内嵌封面和逐字歌词」开关，默认关闭。开启后，本机新下载的 MP3、FLAC 和 M4A 会将可用的封面、普通歌词及逐字时间写进歌曲文件，保留原音频数据。其他格式继续保存独立封面和歌词。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.55/YinLang-0.8.55-release.apk",
+  "sha256": "199e882d2f0d7837da1f047459cb20f04e9973d83ebe6c95e600c5993d9bb916",
+  "sizeBytes": 50652579
 }
