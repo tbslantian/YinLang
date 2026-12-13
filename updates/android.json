@@ -1,8 +1,8 @@
 {
-  "versionCode": 99,
-  "versionName": "0.8.52",
-  "notes": "发现页九个栏目及详情、刷新、跨平台匹配和 MV 均改为由内置来源直连。配置的服务端地址仅用于服务器下载和任务管理。衍生雷达只保留最近 5 首历史记录，新记录自动替换最旧的一首。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.52/YinLang-0.8.52-release.apk",
-  "sha256": "00b30fd71342c4b3df844405e28edcc5b3e5b1caf2e1337855c6c61f8a4b4499",
-  "sizeBytes": 50619811
+  "versionCode": 100,
+  "versionName": "0.8.53",
+  "notes": "修复 Navidrome 歌单中已播放歌曲有时未进入衍生雷达和有效种子的问题，并恢复可确认属于当前音乐库账号的近期播放记录。有效种子保留最近 5 首，满额后自动轮换。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.53/YinLang-0.8.53-release.apk",
+  "sha256": "9adb55eda7389361fa6201dfa65ce972c1812cd0fb9169e87762e430310ab58f",
+  "sizeBytes": 50636195
 }
