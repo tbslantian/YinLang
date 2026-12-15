@@ -1,8 +1,8 @@
 {
-  "versionCode": 102,
-  "versionName": "0.8.55",
-  "notes": "总设置的下载管理新增「内嵌封面和逐字歌词」开关，默认关闭。开启后，本机新下载的 MP3、FLAC 和 M4A 会将可用的封面、普通歌词及逐字时间写进歌曲文件，保留原音频数据。其他格式继续保存独立封面和歌词。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.55/YinLang-0.8.55-release.apk",
-  "sha256": "199e882d2f0d7837da1f047459cb20f04e9973d83ebe6c95e600c5993d9bb916",
-  "sizeBytes": 50652579
+  "versionCode": 103,
+  "versionName": "0.8.56",
+  "notes": "QQ 音乐歌曲搜索改用 lxserver 同款签名接口，由音浪直接请求 QQ 音乐。遇到返回码 2001 会自动重试同一页；仍失败时可在搜索结果中重试本页，聚合搜索保留其他平台的结果。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.56/YinLang-0.8.56-release.apk",
+  "sha256": "b85bbb2e442e4a81a0175289f217b02ca60152eb1f60360fc2920dd7cd91293c",
+  "sizeBytes": 50652599
 }
