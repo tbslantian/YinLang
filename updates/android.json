@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "0.8.58",
-  "notes": "修复 Apple Music 网页跳转导致的动态封面加载失败。找不到符合当前专辑的动态封面时，会尝试中国区和美国区；两区无素材时继续显示静态封面。新增哔哩哔哩独立搜索与账号曲库，补充汽水音乐专栏和 QS 音源解析支持，完善 USB 独占输出的系统回退与诊断。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.58/YinLang-0.8.58-release.apk",
-  "sha256": "83e50818a58d814db0abe937dcfca70597691e9d6b7e4999908aff4f335c2afb",
-  "sizeBytes": 50767439
+  "versionCode": 106,
+  "versionName": "0.8.59",
+  "notes": "修复鼎微 TS20 等安卓横屏车机从播放器返回首页后，常驻播放条被抬高的问题。首页和播放器统一处理系统栏留白，播放条按系统导航栏的实际位置贴底。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.59/YinLang-0.8.59-release.apk",
+  "sha256": "781fc5cd03559e9878f864fe36eeeb8e5a7d96b6c238935ddba0a7a9b27d4fd8",
+  "sizeBytes": 50767471
 }
