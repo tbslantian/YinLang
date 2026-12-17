@@ -1,8 +1,8 @@
 {
-  "versionCode": 106,
-  "versionName": "0.8.59",
-  "notes": "修复鼎微 TS20 等安卓横屏车机从播放器返回首页后，常驻播放条被抬高的问题。首页和播放器统一处理系统栏留白，播放条按系统导航栏的实际位置贴底。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.59/YinLang-0.8.59-release.apk",
-  "sha256": "781fc5cd03559e9878f864fe36eeeb8e5a7d96b6c238935ddba0a7a9b27d4fd8",
-  "sizeBytes": 50767471
+  "versionCode": 107,
+  "versionName": "0.8.60",
+  "notes": "1. 透镜玻璃声波进度：透明主题色使用冰蓝到薄荷青，白色主题色使用玫瑰粉到香槟金。区分已播、已缓冲和未播放，新增当前位置标记，并适配浅色和深色播放器。\n2. 修复 Navidrome 音乐库的添加模板样式：添加服务器页按「局域网发现」和「手动添加」分组，保留设备导入、附近服务器发现和 Navidrome 手动添加。\n3. 播放页进度条上方的歌曲名称和歌手名改为点按弹出菜单。可查看专辑、歌曲或歌手信息，也能复制歌手名；只有再点「搜索」才发起查询。\n4. 「选择来源」新增 B 站搜索入口，仍在 B 站独立搜索，不参与聚合。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.60/YinLang-0.8.60-release.apk",
+  "sha256": "68052cf7b646374b012f0ab05c5ff86cf342e7015a6935a98a63c67563868abe",
+  "sizeBytes": 50819819
 }
