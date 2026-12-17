@@ -1,8 +1,8 @@
 {
-  "versionCode": 107,
-  "versionName": "0.8.60",
-  "notes": "1. 透镜玻璃声波进度：透明主题色使用冰蓝到薄荷青，白色主题色使用玫瑰粉到香槟金。区分已播、已缓冲和未播放，新增当前位置标记，并适配浅色和深色播放器。\n2. 修复 Navidrome 音乐库的添加模板样式：添加服务器页按「局域网发现」和「手动添加」分组，保留设备导入、附近服务器发现和 Navidrome 手动添加。\n3. 播放页进度条上方的歌曲名称和歌手名改为点按弹出菜单。可查看专辑、歌曲或歌手信息，也能复制歌手名；只有再点「搜索」才发起查询。\n4. 「选择来源」新增 B 站搜索入口，仍在 B 站独立搜索，不参与聚合。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.60/YinLang-0.8.60-release.apk",
-  "sha256": "68052cf7b646374b012f0ab05c5ff86cf342e7015a6935a98a63c67563868abe",
+  "versionCode": 108,
+  "versionName": "0.8.61",
+  "notes": "1. 透镜玻璃声波进度条移除细光标。透明主题保留冰蓝到薄荷青，白色主题保留玫瑰粉到香槟金，继续用颜色区分播放进度。\n2. 已添加的音乐库可在「配置服务器」中删除。删除只移除本机保存的连接和登录信息；删除当前服务器后会自动选中另一台，删除最后一台后会回到未连接状态。\n3. 修复 Navidrome、Subsonic、飞牛音乐、道理鱼音乐、Emby、Jellyfin 切换后左上角返回键消失的问题；点按即可返回首页。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.61/YinLang-0.8.61-release.apk",
+  "sha256": "d3076b1977d80f89075c1bccd0541ec633dab93543504bfc77e66769895c86b1",
   "sizeBytes": 50819819
 }
