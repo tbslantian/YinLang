@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "0.8.62",
-  "notes": "1. 新增艺人资料页：支持动态页头、最新发行、热门歌曲、所有歌曲和专辑。热门歌曲沿用搜索结果的音质和 MV 标识。\n2. 从 Navidrome 歌曲进入艺人页时，单独显示当前音乐库的曲目，可以查看全部并直接播放库内版本。\n3. 修复从艺人页播放后缺少动态封面：优先匹配专辑视频，找不到时可使用艺人视频。播放器菜单新增「艺人信息动态背景」，默认开启；关闭后不再请求艺人视频，专辑动态封面仍可单独控制。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.62/YinLang-0.8.62-release.apk",
-  "sha256": "e20bf5f908bb97f97126e384493ad3717ceed3e04ac67003b9e87739dc08340c",
-  "sizeBytes": 50864375
+  "versionCode": 110,
+  "versionName": "0.8.63",
+  "notes": "1. 播放器歌词设置将「和声、对唱与注音」合并为一个开关，「间奏三点」仍可独立设置。深色模式下，当前歌词和已唱到的字使用亮白色。\n2. 切换播放器主题会保留当前封面、旋转黑胶或唱机样式。横屏控制条可通过示意图选择放在左侧封面下方或右侧歌词下方。\n3. 「总设置 → 音乐设置」将「从文件导入」「从网址导入」移到「已导入音源」上方。\n4. 移除总设置里重复的「在线播放音质」入口。Navidrome 音乐库设置中的音质选项及已保存的偏好继续保留。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.63/YinLang-0.8.63-release.apk",
+  "sha256": "3eecb192a38bf8855a907b64687a06b1a3814f58774dc5ba5606f585b4da0c74",
+  "sizeBytes": 50864395
 }
