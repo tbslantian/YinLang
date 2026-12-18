@@ -1,8 +1,8 @@
 {
-  "versionCode": 110,
-  "versionName": "0.8.63",
-  "notes": "1. 播放器歌词设置将「和声、对唱与注音」合并为一个开关，「间奏三点」仍可独立设置。深色模式下，当前歌词和已唱到的字使用亮白色。\n2. 切换播放器主题会保留当前封面、旋转黑胶或唱机样式。横屏控制条可通过示意图选择放在左侧封面下方或右侧歌词下方。\n3. 「总设置 → 音乐设置」将「从文件导入」「从网址导入」移到「已导入音源」上方。\n4. 移除总设置里重复的「在线播放音质」入口。Navidrome 音乐库设置中的音质选项及已保存的偏好继续保留。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.63/YinLang-0.8.63-release.apk",
-  "sha256": "3eecb192a38bf8855a907b64687a06b1a3814f58774dc5ba5606f585b4da0c74",
-  "sizeBytes": 50864395
+  "versionCode": 111,
+  "versionName": "0.8.64",
+  "notes": "歌词体验更新\n• 新增 Apple Music 风格的逐字羽化扫光、弹簧抬升、中英日韩长音放大和白色轮廓外发光；保留音浪原有的时间轴、跳句和拖动定位。\n• 支持跨源补齐缺失的逐字时间和译文，已有时间不被覆盖。新增补词来源、动效强度、光晕半径、单曲手动高光与繁简字形选项。\n• 白天和黑夜统一使用亮白歌词，保留和声、对唱、注音和间奏三点。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.64/YinLang-0.8.64-release.apk",
+  "sha256": "fba0978141d80a25ffbbcc5a2f381aa37775f22c850b1b0fece4e40190cac072",
+  "sizeBytes": 50900748
 }
