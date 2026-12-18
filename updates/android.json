@@ -1,8 +1,8 @@
 {
-  "versionCode": 112,
-  "versionName": "0.8.65",
-  "notes": "• 歌词当前句始终保持亮白，未唱到的字也不再变暗。\n• 逐字扫光沿整句连续移动，跨词、跨行自然衔接，遇到词间停顿会停留；保留原有时间轴及长音高光。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.65/YinLang-0.8.65-release.apk",
-  "sha256": "1384f8382509e2e0daec02de3820ce6ff0fde1eedc1014b451bbcec56da3e6f1",
-  "sizeBytes": 50900748
+  "versionCode": 117,
+  "versionName": "0.8.66",
+  "notes": "- 修复播放器封面被艺人视频覆盖：艺人视频只在艺人页播放；播放器优先使用当前歌曲对应的 Apple Music 专辑动态封面，没有可用视频时保留原歌曲封面。\n- 匹配到 Apple Music 艺人后，热门歌曲按 Top Songs 排序，可播放版本、音质和 MV 标识仍由音浪现有音源匹配；未匹配到艺人或榜单时继续显示原热门歌曲。\n- 艺人简介下新增可点开的 Apple Music 相似艺人。从 Navidrome 歌曲进入时，音乐库歌曲继续单独显示。\n- 修复 Navidrome 开启在线歌词后逐字高亮不生效、英文原词的高亮跑到中文译文上，以及《恋人》等分行歌词跨来源补齐的问题。\n- 普通歌词居中，统一未唱字和后续歌词的亮度；逐字高亮随演唱进度推进。逐字动效和白色外发光统一采用 LyricKt 的参数，移除对应的三项强度与半径调节。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.66/YinLang-0.8.66-release.apk",
+  "sha256": "cfc25ad651b1dd373685ab9fd33784f960dec6c6b2b142b2a1b3cc691d94aa1c",
+  "sizeBytes": 50917712
 }
