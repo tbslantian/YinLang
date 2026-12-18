@@ -1,8 +1,8 @@
 {
-  "versionCode": 111,
-  "versionName": "0.8.64",
-  "notes": "歌词体验更新\n• 新增 Apple Music 风格的逐字羽化扫光、弹簧抬升、中英日韩长音放大和白色轮廓外发光；保留音浪原有的时间轴、跳句和拖动定位。\n• 支持跨源补齐缺失的逐字时间和译文，已有时间不被覆盖。新增补词来源、动效强度、光晕半径、单曲手动高光与繁简字形选项。\n• 白天和黑夜统一使用亮白歌词，保留和声、对唱、注音和间奏三点。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.64/YinLang-0.8.64-release.apk",
-  "sha256": "fba0978141d80a25ffbbcc5a2f381aa37775f22c850b1b0fece4e40190cac072",
+  "versionCode": 112,
+  "versionName": "0.8.65",
+  "notes": "• 歌词当前句始终保持亮白，未唱到的字也不再变暗。\n• 逐字扫光沿整句连续移动，跨词、跨行自然衔接，遇到词间停顿会停留；保留原有时间轴及长音高光。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.65/YinLang-0.8.65-release.apk",
+  "sha256": "1384f8382509e2e0daec02de3820ce6ff0fde1eedc1014b451bbcec56da3e6f1",
   "sizeBytes": 50900748
 }
