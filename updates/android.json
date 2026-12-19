@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "0.8.68",
-  "notes": "- 改进 Navidrome 音乐库的动态封面匹配：本地专辑名与 Apple Music 不一致，或原发行没有动态视频时，可按录音编号（ISRC）回退；没有编号时，核对歌名、完整艺人署名和时长。\n- 优先保留原发行的动态封面。确认是同一录音时，可采用有动态封面的正式专辑；候选有歧义时继续显示静态封面，避免误配现场、混音和伴奏版本。此次更新会重新查询旧版未匹配到的 Navidrome 歌曲。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.68/YinLang-0.8.68-release.apk",
-  "sha256": "e4b7b0bc32c129f13f495c064f89987401e7f778214a19e0b1d40f80b2f565ef",
-  "sizeBytes": 50967452
+  "versionCode": 121,
+  "versionName": "0.8.69",
+  "notes": "- 播放器的音源解析、换源和下一首预解析通知改为顶部浮层。通知出现、换行或消失时，横竖屏的封面、黑胶和唱机都不会被挤压。\n- 全屏歌词继续隐藏这些通知。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.69/YinLang-0.8.69-release.apk",
+  "sha256": "a0556515fb41e2418180288dc69381cb482017362f5d619178da3306fc9a66b6",
+  "sizeBytes": 50967456
 }
