@@ -1,8 +1,8 @@
 {
-  "versionCode": 117,
-  "versionName": "0.8.66",
-  "notes": "- 修复播放器封面被艺人视频覆盖：艺人视频只在艺人页播放；播放器优先使用当前歌曲对应的 Apple Music 专辑动态封面，没有可用视频时保留原歌曲封面。\n- 匹配到 Apple Music 艺人后，热门歌曲按 Top Songs 排序，可播放版本、音质和 MV 标识仍由音浪现有音源匹配；未匹配到艺人或榜单时继续显示原热门歌曲。\n- 艺人简介下新增可点开的 Apple Music 相似艺人。从 Navidrome 歌曲进入时，音乐库歌曲继续单独显示。\n- 修复 Navidrome 开启在线歌词后逐字高亮不生效、英文原词的高亮跑到中文译文上，以及《恋人》等分行歌词跨来源补齐的问题。\n- 普通歌词居中，统一未唱字和后续歌词的亮度；逐字高亮随演唱进度推进。逐字动效和白色外发光统一采用 LyricKt 的参数，移除对应的三项强度与半径调节。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.66/YinLang-0.8.66-release.apk",
-  "sha256": "cfc25ad651b1dd373685ab9fd33784f960dec6c6b2b142b2a1b3cc691d94aa1c",
-  "sizeBytes": 50917712
+  "versionCode": 119,
+  "versionName": "0.8.67",
+  "notes": "- 修复从 QQ 音乐、酷狗、酷我和咪咕播放歌曲时，部分曲目无法匹配 Apple Music 动态封面的问题。能识别不同来源的专辑分级写法，保留豪华版、现场版和伴奏版的区别；没有对应视频时显示静态封面。\n- 播放器动态封面、艺人动态背景、排行榜和在线歌单封面可复用已缓存的内容，减少重复下载。\n- 重复打开同一搜索时可复用有效结果；QQ 音乐搜索遇到 2001 时会尝试备用请求，失败结果不会被当成空结果缓存。\n- 常驻播放条、播放设置、音频链路和播放队列采用透明磨砂风格。桌面歌词支持位置锁定、收起调整手柄，以及滑动调节字号。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.67/YinLang-0.8.67-release.apk",
+  "sha256": "3b85f2823cf324dbc4e05bdf854e813438e2f1f630f50d63cb9fc46916b8d250",
+  "sizeBytes": 50967452
 }
