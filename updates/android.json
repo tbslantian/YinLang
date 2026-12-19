@@ -1,8 +1,8 @@
 {
-  "versionCode": 119,
-  "versionName": "0.8.67",
-  "notes": "- 修复从 QQ 音乐、酷狗、酷我和咪咕播放歌曲时，部分曲目无法匹配 Apple Music 动态封面的问题。能识别不同来源的专辑分级写法，保留豪华版、现场版和伴奏版的区别；没有对应视频时显示静态封面。\n- 播放器动态封面、艺人动态背景、排行榜和在线歌单封面可复用已缓存的内容，减少重复下载。\n- 重复打开同一搜索时可复用有效结果；QQ 音乐搜索遇到 2001 时会尝试备用请求，失败结果不会被当成空结果缓存。\n- 常驻播放条、播放设置、音频链路和播放队列采用透明磨砂风格。桌面歌词支持位置锁定、收起调整手柄，以及滑动调节字号。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.67/YinLang-0.8.67-release.apk",
-  "sha256": "3b85f2823cf324dbc4e05bdf854e813438e2f1f630f50d63cb9fc46916b8d250",
+  "versionCode": 120,
+  "versionName": "0.8.68",
+  "notes": "- 改进 Navidrome 音乐库的动态封面匹配：本地专辑名与 Apple Music 不一致，或原发行没有动态视频时，可按录音编号（ISRC）回退；没有编号时，核对歌名、完整艺人署名和时长。\n- 优先保留原发行的动态封面。确认是同一录音时，可采用有动态封面的正式专辑；候选有歧义时继续显示静态封面，避免误配现场、混音和伴奏版本。此次更新会重新查询旧版未匹配到的 Navidrome 歌曲。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.68/YinLang-0.8.68-release.apk",
+  "sha256": "e4b7b0bc32c129f13f495c064f89987401e7f778214a19e0b1d40f80b2f565ef",
   "sizeBytes": 50967452
 }
