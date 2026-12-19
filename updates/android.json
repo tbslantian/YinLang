@@ -1,8 +1,8 @@
 {
-  "versionCode": 128,
-  "versionName": "0.8.76",
+  "versionCode": 129,
+  "versionName": "0.8.77",
   "notes": "- 常驻播放条改为整块透明透镜，中央和边缘都会折射背景，去除中心模糊，保留原有播放进度条、按钮和手势。\n- 修复列表连续滑动到边界时，播放条的玻璃背景被拉伸、错位或只显示一部分的问题。\n- 首页和播放器的解析提示采用透明磨砂样式，播放器内的解析和预解析提示回到原位悬浮显示，不挤压封面。\n- 本机歌曲支持列表内查找，可从歌曲菜单添加到本机歌单。本机歌单入口与媒体来源、重新扫描并排显示。\n- 我的歌单可通过一个入口切换五个平台，调整常用操作卡片的大小和间距。\n- 优化 QQ 音乐搜索和衍生雷达的结果复用，合并重复查询，减少频繁请求。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.76/YinLang-0.8.76-release.apk",
-  "sha256": "865543d08efc8d2e5687dc3d6fe09743db20b8f51878e77b3cad084bbb07716d",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.77/YinLang-0.8.77-release.apk",
+  "sha256": "f59751545d6891ec781686afd333c09fdb6d98626047b7694b54f23296a42884",
   "sizeBytes": 50984600
 }
