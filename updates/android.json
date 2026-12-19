@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "0.8.69",
-  "notes": "- 播放器的音源解析、换源和下一首预解析通知改为顶部浮层。通知出现、换行或消失时，横竖屏的封面、黑胶和唱机都不会被挤压。\n- 全屏歌词继续隐藏这些通知。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.69/YinLang-0.8.69-release.apk",
-  "sha256": "a0556515fb41e2418180288dc69381cb482017362f5d619178da3306fc9a66b6",
-  "sizeBytes": 50967456
+  "versionCode": 127,
+  "versionName": "0.8.75",
+  "notes": "- 常驻播放条改为整块透明透镜，中央和边缘都会折射背景，去除中心模糊，保留原有播放进度条、按钮和手势。\n- 修复列表连续滑动到边界时，播放条的玻璃背景被拉伸、错位或只显示一部分的问题。\n- 首页和播放器的解析提示采用透明磨砂样式，播放器内的解析和预解析提示回到原位悬浮显示，不挤压封面。\n- 本机歌曲支持列表内查找，可从歌曲菜单添加到本机歌单。本机歌单入口与媒体来源、重新扫描并排显示。\n- 我的歌单可通过一个入口切换五个平台，调整常用操作卡片的大小和间距。\n- 优化 QQ 音乐搜索和衍生雷达的结果复用，合并重复查询，减少频繁请求。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.75/YinLang-0.8.75-release.apk",
+  "sha256": "183c7da39fdf38dd65cc10df31cd3e0ac46beb6f4843beac987521e5a26c17c3",
+  "sizeBytes": 50984604
 }
