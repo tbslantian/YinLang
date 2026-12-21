@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "0.8.86",
-  "notes": "例行维护更新。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.86/YinLang-0.8.86-release.apk",
-  "sha256": "fbba2772b0c0d906ea7b3d29d0717d76c6569557e287579f02950adb10dc2143",
-  "sizeBytes": 51033792
+  "versionCode": 144,
+  "versionName": "0.8.88",
+  "notes": "- 歌手广场、精品歌单的筛选弹窗，以及歌曲菜单里的「下载到本机」「推送到服务端下载」「加入自定义在线歌单」，统一采用播放器「···」的磨砂玻璃样式。\n- 搜索、在线排行榜、歌单广场和 Navidrome 音乐库采用悬浮玻璃标题与搜索栏，去掉顶部遮罩，修整搜索栏边缘的阴影与白边。Navidrome 支持在当前页搜索歌曲或专辑。\n- 艺人、全部歌曲和专辑页面统一玻璃标题和返回按钮；歌曲操作菜单沿用播放器的磨砂材质。\n- 个性化设置新增右侧隐藏导航，可左滑展开，并分别调节触发细条和导航条的长度。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.88/YinLang-0.8.88-release.apk",
+  "sha256": "5af2ac7e1153a30e3fd3f57255b17d86293d9d5563990cdf52e3954c1cd1e674",
+  "sizeBytes": 51100024
 }
