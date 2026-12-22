@@ -35,7 +35,7 @@ Android 版支持 Android 9 及以上。安装后可在「总设置 → 关于 �
 <tbody>
 <tr>
 <td align="center" width="50%"><a href="./screenshots/android/%E5%9C%A8%E7%BA%BF%E6%AD%8C%E5%8D%95.jpg"><img src="./screenshots/android/%E5%9C%A8%E7%BA%BF%E6%AD%8C%E5%8D%95.jpg" alt="在线歌单" width="260"></a><br><b>在线歌单</b></td>
-<td align="center" width="50%"><a href="./screenshots/android/Liquid%20Glass%E9%9A%90%E8%97%8F%E5%BC%B9%E5%87%BA%E5%BC%8F%E5%AF%BC%E8%88%AA%E6%9D%A1%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C.jpg"><img src="./screenshots/android/Liquid%20Glass%E9%9A%90%E8%97%8F%E5%BC%B9%E5%87%BA%E5%BC%8F%E5%AF%BC%E8%88%AA%E6%9D%A1%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C.jpg" alt="Liquid Glass 右侧弹出导航，玻璃折射效果" width="260"></a><br><b>Liquid Glass 右侧弹出导航</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/Liquid%20Glass%E9%9A%90%E8%97%8F%E5%BC%B9%E5%87%BA%E5%BC%8F%E5%AF%BC%E8%88%AA%E6%9D%A1%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C.jpg"><img src="./screenshots/android/Liquid%20Glass%E9%9A%90%E8%97%8F%E5%BC%B9%E5%87%BA%E5%BC%8F%E5%AF%BC%E8%88%AA%E6%9D%A1%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C.jpg" alt="Liquid Glass 右侧弹出导航" width="260"></a><br><b>Liquid Glass 右侧弹出导航玻璃折射效果</b></td>
 </tr>
 <tr>
 <td align="center" colspan="2"><a href="./screenshots/android/AppleMusic%E6%A0%B7%E5%BC%8F%E8%89%BA%E4%BA%BA%E9%A1%B5%E9%9D%A2%E5%8F%8A%E5%8A%A8%E6%80%81%E8%83%8C%E6%99%AF.jpg"><img src="./screenshots/android/AppleMusic%E6%A0%B7%E5%BC%8F%E8%89%BA%E4%BA%BA%E9%A1%B5%E9%9D%A2%E5%8F%8A%E5%8A%A8%E6%80%81%E8%83%8C%E6%99%AF.jpg" alt="Apple Music 风格艺人页与动态背景" width="260"></a><br><b>Apple Music 风格艺人页与动态背景</b></td>
