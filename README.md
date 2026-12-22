@@ -5,38 +5,76 @@ Android 版支持 Android 9 及以上。安装后可在「总设置 → 关于 �
 
 ## 应用截图
 
-从黑胶唱片播放器和同步歌词，到 Navidrome 曲库与在线榜单，下面展示应用的主要界面。
+以下为音浪 Android 界面。点击截图可查看原图。
 
 ### 播放器与歌词
 
 <table>
 <tbody>
 <tr>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/player-vinyl-dark.jpg" alt="黑胶唱片播放器" width="260"><br><b>黑胶唱片与播放信息</b></td>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/player-vinyl-red.jpg" alt="唱片封面播放器" width="260"><br><b>唱片封面与播放控制</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E4%B8%BB%E9%A2%981.jpg"><img src="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E4%B8%BB%E9%A2%981.jpg" alt="播放器主题 1" width="260"></a><br><b>播放器主题 1</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E4%B8%BB%E9%A2%982.jpg"><img src="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E4%B8%BB%E9%A2%982.jpg" alt="播放器主题 2" width="260"></a><br><b>播放器主题 2</b></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/player-landscape.jpg" alt="横屏播放器" width="420"><br><b>横屏播放器布局</b></td>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/player-landscape-lyrics.jpg" alt="横屏播放器与歌词" width="420"><br><b>横屏并排查看封面与歌词</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E4%B8%BB%E9%A2%983-%E7%8E%BB%E7%92%83%E9%80%8F%E9%95%9C.jpg"><img src="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E4%B8%BB%E9%A2%983-%E7%8E%BB%E7%92%83%E9%80%8F%E9%95%9C.jpg" alt="播放器主题 3 · 透镜玻璃" width="260"></a><br><b>播放器主题 3 · 透镜玻璃</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E4%B8%BB%E9%A2%984.jpg"><img src="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E4%B8%BB%E9%A2%984.jpg" alt="播放器主题 4" width="260"></a><br><b>播放器主题 4</b></td>
 </tr>
 <tr>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/player-landscape-controls.jpg" alt="横屏播放进度与控制" width="420"><br><b>播放进度与控制</b></td>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/lyrics-fullscreen.jpg" alt="全屏同步歌词" width="260"><br><b>全屏同步歌词</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E9%80%90%E5%AD%97%E6%AD%8C%E8%AF%8D.jpg"><img src="./screenshots/android/%E9%80%90%E5%AD%97%E6%AD%8C%E8%AF%8D.jpg" alt="逐字歌词" width="260"></a><br><b>逐字歌词</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E6%AD%8C%E8%AF%8D%E8%AE%BE%E7%BD%AE.jpg"><img src="./screenshots/android/%E6%AD%8C%E8%AF%8D%E8%AE%BE%E7%BD%AE.jpg" alt="歌词设置" width="260"></a><br><b>歌词设置</b></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><a href="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E8%AE%BE%E7%BD%AE.jpg"><img src="./screenshots/android/%E6%92%AD%E6%94%BE%E5%99%A8%E8%AE%BE%E7%BD%AE.jpg" alt="播放器设置" width="260"></a><br><b>播放器设置</b></td>
 </tr>
 </tbody>
 </table>
 
-### Navidrome 曲库
+### 在线发现与导航
 
 <table>
 <tbody>
 <tr>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/navidrome-library.jpg" alt="Navidrome 音乐库首页" width="260"><br><b>音乐库首页与歌单</b></td>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/tbslantian/YinLang/main/screenshots/navidrome-discover.jpg" alt="Navidrome 曲库发现页" width="260"><br><b>随心听、常听专辑与随机推荐</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E5%9C%A8%E7%BA%BF%E6%AD%8C%E5%8D%95.jpg"><img src="./screenshots/android/%E5%9C%A8%E7%BA%BF%E6%AD%8C%E5%8D%95.jpg" alt="在线歌单" width="260"></a><br><b>在线歌单</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/Liquid%20Glass%E9%9A%90%E8%97%8F%E5%BC%B9%E5%87%BA%E5%BC%8F%E5%AF%BC%E8%88%AA%E6%9D%A1%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C.jpg"><img src="./screenshots/android/Liquid%20Glass%E9%9A%90%E8%97%8F%E5%BC%B9%E5%87%BA%E5%BC%8F%E5%AF%BC%E8%88%AA%E6%9D%A1%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C.jpg" alt="Liquid Glass 右侧弹出导航" width="260"></a><br><b>Liquid Glass 右侧弹出导航</b></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><a href="./screenshots/android/AppleMusic%E6%A0%B7%E5%BC%8F%E8%89%BA%E4%BA%BA%E9%A1%B5%E9%9D%A2%E5%8F%8A%E5%8A%A8%E6%80%81%E8%83%8C%E6%99%AF.jpg"><img src="./screenshots/android/AppleMusic%E6%A0%B7%E5%BC%8F%E8%89%BA%E4%BA%BA%E9%A1%B5%E9%9D%A2%E5%8F%8A%E5%8A%A8%E6%80%81%E8%83%8C%E6%99%AF.jpg" alt="Apple Music 风格艺人页与动态背景" width="260"></a><br><b>Apple Music 风格艺人页与动态背景</b></td>
 </tr>
 </tbody>
 </table>
 
+### 音乐库与下载
+
+<table>
+<tbody>
+<tr>
+<td align="center" width="50%"><a href="./screenshots/android/navidrome%E9%9F%B3%E4%B9%90%E5%BA%93.jpg"><img src="./screenshots/android/navidrome%E9%9F%B3%E4%B9%90%E5%BA%93.jpg" alt="Navidrome 音乐库" width="260"></a><br><b>Navidrome 音乐库</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%9E%E6%8E%A5%E6%96%B9%E5%BC%8F.png"><img src="./screenshots/android/%E6%94%AF%E6%8C%81%E7%9A%84%E6%9C%8D%E5%8A%A1%E5%99%A8%E8%BF%9E%E6%8E%A5%E6%96%B9%E5%BC%8F.png" alt="支持的服务器连接方式" width="260"></a><br><b>支持的服务器连接方式</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="./screenshots/android/%E4%B8%8B%E8%BD%BD%E5%88%B0%E6%9C%AC%E6%9C%BA.jpg"><img src="./screenshots/android/%E4%B8%8B%E8%BD%BD%E5%88%B0%E6%9C%AC%E6%9C%BA.jpg" alt="下载到本机" width="260"></a><br><b>下载到本机</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E4%B8%8B%E8%BD%BD%E5%88%B0Nas%E6%94%B6%E8%97%8F.jpg"><img src="./screenshots/android/%E4%B8%8B%E8%BD%BD%E5%88%B0Nas%E6%94%B6%E8%97%8F.jpg" alt="推送到 NAS 下载" width="260"></a><br><b>推送到 NAS 下载</b></td>
+</tr>
+</tbody>
+</table>
+
+### 音频输出与音效
+
+<table>
+<tbody>
+<tr>
+<td align="center" colspan="2"><a href="./screenshots/android/4%E7%A7%8D%E8%BE%93%E5%87%BA%E9%A9%B1%E5%8A%A8%E5%92%8CUSB%E7%8B%AC%E5%8D%A0%E8%BE%93%E5%87%BA.png"><img src="./screenshots/android/4%E7%A7%8D%E8%BE%93%E5%87%BA%E9%A9%B1%E5%8A%A8%E5%92%8CUSB%E7%8B%AC%E5%8D%A0%E8%BE%93%E5%87%BA.png" alt="四种输出驱动与 USB 独占输出" width="620"></a><br><b>四种输出驱动与 USB 独占输出</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="./screenshots/android/%E9%9F%B3%E8%BD%A8%E5%88%86%E6%9E%90.jpg"><img src="./screenshots/android/%E9%9F%B3%E8%BD%A8%E5%88%86%E6%9E%90.jpg" alt="音轨分析" width="260"></a><br><b>音轨分析</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E8%B0%83%E9%9F%B3%E5%8F%B0.jpg"><img src="./screenshots/android/%E8%B0%83%E9%9F%B3%E5%8F%B0.jpg" alt="调音台" width="260"></a><br><b>调音台</b></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="./screenshots/android/%E5%9B%BE%E5%BD%A2EQ%E5%8F%82%E6%95%B0EQ.jpg"><img src="./screenshots/android/%E5%9B%BE%E5%BD%A2EQ%E5%8F%82%E6%95%B0EQ.jpg" alt="图形 EQ 与参数 EQ" width="260"></a><br><b>图形 EQ 与参数 EQ</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E9%A2%84%E8%AE%BE%E9%9F%B3%E6%95%88%E5%8F%8A%E8%80%B3%E6%9C%BA%E9%9F%B3%E6%95%88.jpg"><img src="./screenshots/android/%E9%A2%84%E8%AE%BE%E9%9F%B3%E6%95%88%E5%8F%8A%E8%80%B3%E6%9C%BA%E9%9F%B3%E6%95%88.jpg" alt="预设音效与耳机音效" width="260"></a><br><b>预设音效与耳机音效</b></td>
+</tr>
+</tbody>
+</table>
 
 ## 在线音乐
 
