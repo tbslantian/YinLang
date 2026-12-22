@@ -34,7 +34,7 @@ Android 版支持 Android 9 及以上。安装后可在「总设置 → 关于 �
 <table>
 <tbody>
 <tr>
-<td align="center" width="50%"><a href="./screenshots/android/%E5%9C%A8%E7%BA%BF%E6%AD%8C%E5%8D%95.jpg"><img src="./screenshots/android/%E5%9C%A8%E7%BA%BF%E6%AD%8C%E5%8D%95.jpg" alt="在线歌单" width="260"></a><br><b>在线歌单</b></td>
+<td align="center" width="50%"><a href="./screenshots/android/%E5%9C%A8%E7%BA%BF%E6%AD%8C%E5%8D%95.jpg"><img src="./screenshots/android/%E5%9C%A8%E7%BA%BF%E6%AD%8C%E5%8D%95.jpg" alt="在线歌单" width="260"></a><br><b>在线歌单、底部玻璃常驻播放条</b></td>
 <td align="center" width="50%"><a href="./screenshots/android/Liquid%20Glass%E9%9A%90%E8%97%8F%E5%BC%B9%E5%87%BA%E5%BC%8F%E5%AF%BC%E8%88%AA%E6%9D%A1%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C.jpg"><img src="./screenshots/android/Liquid%20Glass%E9%9A%90%E8%97%8F%E5%BC%B9%E5%87%BA%E5%BC%8F%E5%AF%BC%E8%88%AA%E6%9D%A1%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C.jpg" alt="Liquid Glass 右侧弹出导航" width="260"></a><br><b>Liquid Glass 右侧弹出导航玻璃折射效果</b></td>
 </tr>
 <tr>
