@@ -1,8 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "0.8.88",
-  "notes": "- 歌手广场、精品歌单的筛选弹窗，以及歌曲菜单里的「下载到本机」「推送到服务端下载」「加入自定义在线歌单」，统一采用播放器「···」的磨砂玻璃样式。\n- 搜索、在线排行榜、歌单广场和 Navidrome 音乐库采用悬浮玻璃标题与搜索栏，去掉顶部遮罩，修整搜索栏边缘的阴影与白边。Navidrome 支持在当前页搜索歌曲或专辑。\n- 艺人、全部歌曲和专辑页面统一玻璃标题和返回按钮；歌曲操作菜单沿用播放器的磨砂材质。\n- 个性化设置新增右侧隐藏导航，可左滑展开，并分别调节触发细条和导航条的长度。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.88/YinLang-0.8.88-release.apk",
-  "sha256": "5af2ac7e1153a30e3fd3f57255b17d86293d9d5563990cdf52e3954c1cd1e674",
+  "versionCode": 145,
+  "versionName": "0.8.89",
+  "notes": "- 修复「右侧隐藏」导航在榜单详情、歌单广场的歌单详情中不显示的问题。\n- 登录音乐平台后，从首页进入推荐、最近播放、喜欢的歌曲、热门歌曲、雷达歌单和歌手广场，都可从屏幕右侧左滑展开导航。\n- Navidrome 的歌单详情、发现、歌曲、专辑列表及专辑详情也支持右侧导航；常规底部导航布局保持原样。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.89/YinLang-0.8.89-release.apk",
+  "sha256": "6cc159feba0d4847b6cf60b8c7b445522380d0ab8d13ad32e1f0d2f549fb4094",
   "sizeBytes": 51100024
 }
