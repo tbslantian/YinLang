@@ -1,8 +1,8 @@
 {
-  "versionCode": 145,
-  "versionName": "0.8.89",
-  "notes": "- 修复「右侧隐藏」导航在榜单详情、歌单广场的歌单详情中不显示的问题。\n- 登录音乐平台后，从首页进入推荐、最近播放、喜欢的歌曲、热门歌曲、雷达歌单和歌手广场，都可从屏幕右侧左滑展开导航。\n- Navidrome 的歌单详情、发现、歌曲、专辑列表及专辑详情也支持右侧导航；常规底部导航布局保持原样。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.89/YinLang-0.8.89-release.apk",
-  "sha256": "6cc159feba0d4847b6cf60b8c7b445522380d0ab8d13ad32e1f0d2f549fb4094",
-  "sizeBytes": 51100024
+  "versionCode": 146,
+  "versionName": "0.8.90",
+  "notes": "1. 透镜玻璃播放器在白天模式使用冰蓝到薄荷青的声波进度配色。\n2. 总设置、个性化、音乐设置、缓存管理与下载管理新增悬浮玻璃页头，内容可滑过页头后方。\n3. 去掉首页和 Navidrome 切换栏的彩色波纹，优化新歌速递首屏加载和滚动性能。\n4. 新增玻璃材质设置，可调节常驻播放条、导航条、解析通知条和通用弹窗。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.90/YinLang-0.8.90-release.apk",
+  "sha256": "e793d28ed26c180e555cb2f7fd33f48520fd8d43c5768e530a14dd1af5d2bc6f",
+  "sizeBytes": 51116408
 }
