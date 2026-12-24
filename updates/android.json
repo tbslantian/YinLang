@@ -1,8 +1,8 @@
 {
-  "versionCode": 148,
-  "versionName": "0.8.92",
+  "versionCode": 149,
+  "versionName": "0.8.93",
   "notes": "1. 新增播放器主题「透镜玻璃 2」。三个播放键改为更小、更圆润的圆角正方形，时间和音质胶囊使用同款折射玻璃，移除底部整块透明面板。\n2. 首页「我的歌单」「收藏的音乐」「本机歌曲」「NAS 歌单」采用悬浮玻璃页头，左侧返回键、右侧标题胶囊。取消顶部蒙版，列表可从页头后方滚过。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.92/YinLang-0.8.92-release.apk",
-  "sha256": "a55d82ca1d14994334a15e00894937cbd10995362481b0676cd5e074bad2e9ce",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.93/YinLang-0.8.93-release.apk",
+  "sha256": "d8c6c379322eefb2879b1dcdd8007c35051bde61597f311659bcf1e35ff9912a",
   "sizeBytes": 51116412
 }
