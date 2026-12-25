@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "0.8.93",
-  "notes": "1. 新增播放器主题「透镜玻璃 2」。三个播放键改为更小、更圆润的圆角正方形，时间和音质胶囊使用同款折射玻璃，移除底部整块透明面板。\n2. 首页「我的歌单」「收藏的音乐」「本机歌曲」「NAS 歌单」采用悬浮玻璃页头，左侧返回键、右侧标题胶囊。取消顶部蒙版，列表可从页头后方滚过。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.93-build150/YinLang-0.8.93-build150.apk",
-  "sha256": "46dbbdb932ecba13bd3372c9948e8b2c3ef025a446cf036ff280e5f397c778b1",
-  "sizeBytes": 51116412
+  "versionCode": 151,
+  "versionName": "0.8.94",
+  "notes": "1. 艺人页支持按平台查看：「所有歌曲」在「热门」后新增平台按钮，「所有专辑」在筛选栏右侧新增同款按钮。切换时会匹配所选平台的同一艺人，并在当前页显示对应的歌曲或专辑。艺人主页移除了「在 Apple Music 查看艺人」入口。\n2. 播放器菜单顶部改为「歌词设置、音质、音效、播放设置、调节音量」，移除下方的重复入口。「调节音量」直接打开现有音量旋钮。\n3. 歌词设置首项新增「手动匹配歌词」。打开后自动搜索当前歌曲，结果分为「逐字歌词」和「普通歌词」，也可编辑关键词重新搜索。选中的版本按歌曲保存，可随时恢复自动匹配。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.94-build151/YinLang-0.8.94-build151.apk",
+  "sha256": "3cd4ea08bd4b468b98f26074184d03e0b6c328c723726b9d688e32d3251d99ed",
+  "sizeBytes": 51150060
 }
