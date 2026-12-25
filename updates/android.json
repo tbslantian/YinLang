@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
-  "versionName": "0.8.94",
-  "notes": "1. 艺人页支持按平台查看：「所有歌曲」在「热门」后新增平台按钮，「所有专辑」在筛选栏右侧新增同款按钮。切换时会匹配所选平台的同一艺人，并在当前页显示对应的歌曲或专辑。艺人主页移除了「在 Apple Music 查看艺人」入口。\n2. 播放器菜单顶部改为「歌词设置、音质、音效、播放设置、调节音量」，移除下方的重复入口。「调节音量」直接打开现有音量旋钮。\n3. 歌词设置首项新增「手动匹配歌词」。打开后自动搜索当前歌曲，结果分为「逐字歌词」和「普通歌词」，也可编辑关键词重新搜索。选中的版本按歌曲保存，可随时恢复自动匹配。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.94-build151/YinLang-0.8.94-build151.apk",
-  "sha256": "3cd4ea08bd4b468b98f26074184d03e0b6c328c723726b9d688e32d3251d99ed",
+  "versionCode": 152,
+  "versionName": "0.8.95",
+  "notes": "1. 「透镜玻璃」和「透镜玻璃 2」的上一首、播放／暂停、下一首图标放大 40%，玻璃底座、声波和按钮位置保持不变。\n2. 「下载到本机」和「推送到服务器下载」优先检测首选音质和歌曲已标明的音质，最多同时检测两档。通过一档就能选一档，无需等全部检测结束。\n3. 1 分钟内为同一首在线歌曲重新打开下载窗口或切换下载方式，可复用已验证的直链音质。过期结果会重新检测。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.95-build152/YinLang-0.8.95-build152.apk",
+  "sha256": "947d80a40d63d771ebc6f92dffc1cc7497d1a51be99b48be1e8d1422f7a63a1a",
   "sizeBytes": 51150060
 }
