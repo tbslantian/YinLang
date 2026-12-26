@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "0.8.95",
-  "notes": "1. 「透镜玻璃」和「透镜玻璃 2」的上一首、播放／暂停、下一首图标放大 40%，玻璃底座、声波和按钮位置保持不变。\n2. 「下载到本机」和「推送到服务器下载」优先检测首选音质和歌曲已标明的音质，最多同时检测两档。通过一档就能选一档，无需等全部检测结束。\n3. 1 分钟内为同一首在线歌曲重新打开下载窗口或切换下载方式，可复用已验证的直链音质。过期结果会重新检测。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.95-build152/YinLang-0.8.95-build152.apk",
-  "sha256": "947d80a40d63d771ebc6f92dffc1cc7497d1a51be99b48be1e8d1422f7a63a1a",
-  "sizeBytes": 51150060
+  "versionCode": 153,
+  "versionName": "0.8.96",
+  "notes": "1. 修复首页歌手广场中酷狗歌手歌曲列表缺少封面的问题。\n2. 耳机音效补充 Original Sound、清澈悦耳、OPPO Enco X2，预设列表共 41 项，简化名称显示。\n3. 个性化「玻璃材质」为常驻播放条、导航条、解析通知条增加独立的「文字随背景自动变色」开关。默认开启，关闭后文字跟随浅色或深色模式。\n4. 本机歌曲增加歌曲名称、修改时间、文件大小、音频格式升降序排列，并记住选择。\n5. 本机歌曲和 Navidrome 歌单增加右侧 0、A–Z、# 快捷导航，支持点按、上下滑动和字母放大提示，中文按拼音首字母定位。字母栏贴屏幕右侧悬浮，歌曲卡片保持原有宽度，兼顾右侧隐藏导航手势。\n6. Navidrome 歌单页使用右上角悬浮玻璃胶囊显示歌单名，排序弹窗接入通用玻璃材质。封面按原图比例显示，最大宽度与页面内容对齐，支持高清原图和大图失败后的尺寸回退。\n",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.96-build153/YinLang-0.8.96-build153.apk",
+  "sha256": "c2b0c32316d04fa259179240ce6729a5bbd955f2d8bdc34106ef237ff36040c3",
+  "sizeBytes": 51166440
 }
