@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "0.8.96",
-  "notes": "1. 修复首页歌手广场中酷狗歌手歌曲列表缺少封面的问题。\n2. 耳机音效补充 Original Sound、清澈悦耳、OPPO Enco X2，预设列表共 41 项，简化名称显示。\n3. 个性化「玻璃材质」为常驻播放条、导航条、解析通知条增加独立的「文字随背景自动变色」开关。默认开启，关闭后文字跟随浅色或深色模式。\n4. 本机歌曲增加歌曲名称、修改时间、文件大小、音频格式升降序排列，并记住选择。\n5. 本机歌曲和 Navidrome 歌单增加右侧 0、A–Z、# 快捷导航，支持点按、上下滑动和字母放大提示，中文按拼音首字母定位。字母栏贴屏幕右侧悬浮，歌曲卡片保持原有宽度，兼顾右侧隐藏导航手势。\n6. Navidrome 歌单页使用右上角悬浮玻璃胶囊显示歌单名，排序弹窗接入通用玻璃材质。封面按原图比例显示，最大宽度与页面内容对齐，支持高清原图和大图失败后的尺寸回退。\n",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.96-build153/YinLang-0.8.96-build153.apk",
-  "sha256": "c2b0c32316d04fa259179240ce6729a5bbd955f2d8bdc34106ef237ff36040c3",
-  "sizeBytes": 51166440
+  "versionCode": 154,
+  "versionName": "0.8.97",
+  "notes": "1. 首页歌手广场的歌手详情改用右上角悬浮玻璃姓名胶囊，移除顶部蒙版。点按歌手名可打开匹配的 Apple Music 官方艺人页。\n2. 点按首页歌曲的 MV 标签，可在当前页面直接打开 MV 播放框。关闭后回到原来的列表位置，保留画质、倍速及全屏控制。\n",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.97-build154/YinLang-0.8.97-build154.apk",
+  "sha256": "fcdbba0f813c67413110d461f3782a1da1f98fc298b0d6e2b3097aafaeb844f3",
+  "sizeBytes": 51166444
 }
