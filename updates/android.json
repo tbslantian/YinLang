@@ -1,8 +1,8 @@
 {
-  "versionCode": 156,
-  "versionName": "0.8.99",
-  "notes": "1. 修复歌手广场艺人名称跳转。进入歌手的歌曲列表后，点击右上角的艺人名称即可打开音浪内的艺人页，查看热门歌曲、专辑等内容。返回时回到该歌手的歌曲列表。\n2. 播放器「歌词设置」新增「歌词动效」，可调节长音放大、上浮、横向扩张、起势速度、轮廓发光、光晕半径、退光余韵、滚动弹性和景深，支持实时预览、重播、对比和恢复默认。\n3. 优化逐字歌词换句效果，上一行的长音光晕可以自然淡出。手动翻看歌词时暂时取消景深，方便阅读。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.99-build156/YinLang-0.8.99-build156.apk",
-  "sha256": "25099f26823ca6b2162a690466c27edc659743d60cb48ed58bea7f2f90562b28",
-  "sizeBytes": 52988350
+  "versionCode": 157,
+  "versionName": "0.8.100",
+  "notes": "1. 修复艺人页「所有歌曲」「所有专辑」切换至网易云、QQ 音乐、酷狗时，因同名艺人而无法匹配的问题。五个平台统一结合搜索排序及可用的歌曲、发行数量判断。\n2. 遇到难以区分的同名艺人，可根据头像、作品数量和平台 ID 手动选择。同一次浏览艺人页时，歌曲和专辑列表共用匹配结果，减少重复查询。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.100-build157/YinLang-0.8.100-build157.apk",
+  "sha256": "4b85bbea6e78e6032f8aa306d5f5fa78b9e5df7ab804aaf1cc484c374f9e4f44",
+  "sizeBytes": 52988586
 }
