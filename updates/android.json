@@ -1,7 +1,7 @@
 {
   "versionCode": 155,
   "versionName": "0.8.98",
-  "notes": "1. 耳机音效新增 Poweramp 1037 内置的 20,531 条 AutoEq 预设，覆盖 7,267 个型号名称。保留原有 41 项。\n2. 耳机音效支持离线搜索品牌和型号。同型号的测量版本分别显示，并标明参数 EQ 或 32 段图形 EQ。\r\n",
+  "notes": "1. 耳机音效新增内置 20,531 条 AutoEq 预设，覆盖 7,267 个型号名称。保留原有 41 项。\n2. 耳机音效支持离线搜索品牌和型号。同型号的测量版本分别显示，并标明参数 EQ 或 32 段图形 EQ。\r\n",
   "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.98-build155/YinLang-0.8.98-build155.apk",
   "sha256": "6c41054e5058e3cee66b1d218201f6890c729d261bbdb86ab9f111d00ef54263",
   "sizeBytes": 52971966
