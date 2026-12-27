@@ -1,8 +1,8 @@
 {
-  "versionCode": 155,
-  "versionName": "0.8.98",
-  "notes": "1. 耳机音效新增内置 20,531 条 AutoEq 预设，覆盖 7,267 个型号名称。保留原有 41 项。\n2. 耳机音效支持离线搜索品牌和型号。同型号的测量版本分别显示，并标明参数 EQ 或 32 段图形 EQ。\r\n",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.98-build155/YinLang-0.8.98-build155.apk",
-  "sha256": "6c41054e5058e3cee66b1d218201f6890c729d261bbdb86ab9f111d00ef54263",
-  "sizeBytes": 52971966
+  "versionCode": 156,
+  "versionName": "0.8.99",
+  "notes": "1. 修复歌手广场艺人名称跳转。进入歌手的歌曲列表后，点击右上角的艺人名称即可打开音浪内的艺人页，查看热门歌曲、专辑等内容。返回时回到该歌手的歌曲列表。\n2. 播放器「歌词设置」新增「歌词动效」，可调节长音放大、上浮、横向扩张、起势速度、轮廓发光、光晕半径、退光余韵、滚动弹性和景深，支持实时预览、重播、对比和恢复默认。\n3. 优化逐字歌词换句效果，上一行的长音光晕可以自然淡出。手动翻看歌词时暂时取消景深，方便阅读。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.99-build156/YinLang-0.8.99-build156.apk",
+  "sha256": "25099f26823ca6b2162a690466c27edc659743d60cb48ed58bea7f2f90562b28",
+  "sizeBytes": 52988350
 }
