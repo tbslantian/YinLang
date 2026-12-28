@@ -1,8 +1,8 @@
 {
-  "versionCode": 158,
-  "versionName": "0.8.101",
-  "notes": "1. 「总设置 → 个性化 → 主题」新增海盐蓝、松石青、杏子橙、蔷薇粉、鸢尾紫、橄榄绿，均适配浅色和深色模式。玻璃返回按钮、胶囊、导航条、常驻播放条、通用弹出框和解析通知条保留原有玻璃配色。\n2. 首页头像和常驻播放条封面优先复用已加载的图片，减少切换页面时的重复请求、解码和闪白。返回页面时，封面上的播放按钮也不会反复弹出。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.101-build158/YinLang-0.8.101-build158.apk",
-  "sha256": "074f9ba2f7d2f7fa5db85b0fd29058974acb5cf3bb879107d88951fa5b03a7fc",
-  "sizeBytes": 52988586
+  "versionCode": 159,
+  "versionName": "0.8.102",
+  "notes": "1. 播放器新增「冰霜玻璃」主题。在「播放器 → ⋯ → 播放器主题」中选择后，歌名和艺人名随播放进度从上向下结冰，进度条与上一首、播放/暂停、下一首三个图标同步呈现冰晶推进效果。\n2. 冰晶和高光仅在进度条与播放图标轮廓内显示，移除音量条前端的发光雪花。音量条按当前音量显示冰纹，拖动时显示百分比。\n3. 优化经典主题音量条的触摸响应，扩大可拖动区域，调节时更跟手。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.102-build159/YinLang-0.8.102-build159.apk",
+  "sha256": "e851ef526bb88985c34fcf00611aa70c3fe5b21d96c9566576dd64c1c1751847",
+  "sizeBytes": 53004970
 }
