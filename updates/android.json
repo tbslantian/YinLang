@@ -1,8 +1,8 @@
 {
-  "versionCode": 157,
-  "versionName": "0.8.100",
-  "notes": "1. 修复艺人页「所有歌曲」「所有专辑」切换至网易云、QQ 音乐、酷狗时，因同名艺人而无法匹配的问题。五个平台统一结合搜索排序及可用的歌曲、发行数量判断。\n2. 遇到难以区分的同名艺人，可根据头像、作品数量和平台 ID 手动选择。同一次浏览艺人页时，歌曲和专辑列表共用匹配结果，减少重复查询。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.100-build157/YinLang-0.8.100-build157.apk",
-  "sha256": "4b85bbea6e78e6032f8aa306d5f5fa78b9e5df7ab804aaf1cc484c374f9e4f44",
+  "versionCode": 158,
+  "versionName": "0.8.101",
+  "notes": "1. 「总设置 → 个性化 → 主题」新增海盐蓝、松石青、杏子橙、蔷薇粉、鸢尾紫、橄榄绿，均适配浅色和深色模式。玻璃返回按钮、胶囊、导航条、常驻播放条、通用弹出框和解析通知条保留原有玻璃配色。\n2. 首页头像和常驻播放条封面优先复用已加载的图片，减少切换页面时的重复请求、解码和闪白。返回页面时，封面上的播放按钮也不会反复弹出。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.101-build158/YinLang-0.8.101-build158.apk",
+  "sha256": "074f9ba2f7d2f7fa5db85b0fd29058974acb5cf3bb879107d88951fa5b03a7fc",
   "sizeBytes": 52988586
 }
