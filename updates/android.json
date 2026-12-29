@@ -1,8 +1,8 @@
 {
-  "versionCode": 159,
-  "versionName": "0.8.102",
+  "versionCode": 160,
+  "versionName": "0.8.103",
   "notes": "1. 播放器新增「冰霜玻璃」主题。在「播放器 → ⋯ → 播放器主题」中选择后，歌名和艺人名随播放进度从上向下结冰，进度条与上一首、播放/暂停、下一首三个图标同步呈现冰晶推进效果。\n2. 冰晶和高光仅在进度条与播放图标轮廓内显示，移除音量条前端的发光雪花。音量条按当前音量显示冰纹，拖动时显示百分比。\n3. 优化经典主题音量条的触摸响应，扩大可拖动区域，调节时更跟手。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.102-build159/YinLang-0.8.102-build159.apk",
-  "sha256": "e851ef526bb88985c34fcf00611aa70c3fe5b21d96c9566576dd64c1c1751847",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.8.103-build160/YinLang-0.8.103-build160.apk",
+  "sha256": "797c2731fde91e48cd5bedbad2230122ee17e3565ca0311d601b658b3935a413",
   "sizeBytes": 53004970
 }
