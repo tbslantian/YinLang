@@ -1,8 +1,8 @@
 {
-  "versionCode": 166,
-  "versionName": "0.9.3",
-  "notes": "1. 重写播放器混响算法，将早期反射和混响尾音分开处理，采用四级扩散与左右声道交叉反馈。保留「礼堂」「体育馆」等八组预设。\n2. 调整混响旋钮的响应。预延时控制尾音出现的时间，预延时混合控制早期反射与尾音的比例，干湿混合控制原声与混响的比例。播放时可查看混响是否已生效或被旁路。\n3. 测试版选过系统音效兼容模式的用户，升级后自动恢复普通 AudioTrack，并保留原有设备的采样率、位深和音效设置。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.9.3-build166/YinLang-0.9.3-build166.apk",
-  "sha256": "c6dead647c25486a94b44f144da99ab42d4c34b2a9ef7767f2105d38564363a9",
-  "sizeBytes": 55383064
+  "versionCode": 167,
+  "versionName": "0.9.4",
+  "notes": "1. 移除播放器歌词设置中的「本曲手动高光」，保留自动长音高光和手动匹配歌词。\n2. 修复跨源补词的来源选择和缓存。指定来源时按所选渠道查找，关闭后停止跨源请求。逐字时间不完整的歌词可继续补齐，同时保留普通歌词行。\n3. 改进蓝牙耳机等设备的输出切换，加入实际输出检查与重试，修正自动选择和设备断开后的回退。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.9.4-build167/YinLang-0.9.4-build167.apk",
+  "sha256": "87a0a115a88e61be9e804f4a81977f9331d92c38ac0c5ee86286199c435e56fa",
+  "sizeBytes": 55383136
 }
