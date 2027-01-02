@@ -1,8 +1,8 @@
 {
-  "versionCode": 167,
-  "versionName": "0.9.4",
-  "notes": "1. 移除播放器歌词设置中的「本曲手动高光」，保留自动长音高光和手动匹配歌词。\n2. 修复跨源补词的来源选择和缓存。指定来源时按所选渠道查找，关闭后停止跨源请求。逐字时间不完整的歌词可继续补齐，同时保留普通歌词行。\n3. 改进蓝牙耳机等设备的输出切换，加入实际输出检查与重试，修正自动选择和设备断开后的回退。",
-  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.9.4-build167/YinLang-0.9.4-build167.apk",
-  "sha256": "87a0a115a88e61be9e804f4a81977f9331d92c38ac0c5ee86286199c435e56fa",
-  "sizeBytes": 55383136
+  "versionCode": 168,
+  "versionName": "0.9.5",
+  "notes": "1. 优化音频处理、歌词动效、封面模糊和歌曲排序，将更多计算迁移至 Rust。\n2. 修复音乐库缓存写入失败时可能出现的播放中断和整首重复下载。\n3. 修复 AirPlay 投送时音频帧分段到达可能导致的中断。\n4. 改进带较大 ID3 标签的音频识别，补读不完整的 Ogg 和 WAV 文件头。\n5. 修复排行榜、歌单加载时筛选结果与加载提示互相干扰的问题，刷新失败后保留当前筛选。",
+  "apkUrl": "https://github.com/tbslantian/YinLang/releases/download/android-v0.9.5-build168/YinLang-0.9.5-build168.apk",
+  "sha256": "586e4f733949af15ebaef6b59483b1059723c05819c1af691eb40faf0e04878c",
+  "sizeBytes": 55612516
 }
